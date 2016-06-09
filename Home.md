@@ -1,3 +1,43 @@
-Welcome to the Holo-project wiki!
+Concept du jeu d’échec holographique
 ***
+
+# Présentation
+Il s’agit d’un jeu d’échec connecté à Constellation. Le jeu relie 1 ou plusieurs smartphone/tablette, une pyramide holographique et le serveur constellation.
+Le principe est le suivant. Le (ou les joueurs), déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu en 3D affiché par l’hologramme. Ce dernier est, en outre, capable de générer des animations de combat entre les pièces. Pendant une partie, une tonne d’information/de statistique est envoyée au serveur constellation.
+
+## 1.	Appli jeu 2D sur smartphone/tablette
+
+### 1.1.	Présentation
+
+Jeu d’échec en 2D sur smartphone/tablette. Le périphérique sert de télécommande, autrement dit il contrôle la projection de l’hologramme. 
+
+### 1.2.	Cahier des charges
+
+-	Appli sur smartphone - Androïd, BB… - utilisation de _Cordova_, javascript.
+-	Déclencher le mouvement d’une pièce sur le plateau 3D de l’hologramme .
+
+## 2.	Package jeu 3D sur hologramme
+
+### 2.1.	Présentation
+
+Modélisation 3D du plateau d’échec, plateau projeté sous forme d’hologramme. 
+
+### 2.2.	Cahier des charges : 
+
+-	Etre capable de recevoir une information de l’application du smartphone = message callback en provenance du serveur constellation
+-	Etre capable de d’analyser cette information et réagir en fonction de l’information reçue selon les situations suivantes : Déplacement d’une pièce, combat entre 2 pièces (animation victoire)
+-	Générer des state object vers le serveur
+
+#### 2.2.1.	Caractéristique des state object
+
+Idées possibles :
+-	Nombre de pièces perdues pendant la partie
+-	Type des pièces pièce perdues
+-	Nombre de pièces abattues/tuées
+-	Types des pièces abattues/tuées
+-	Durée moyenne entre les coups
+-	Pièce la plus souvent déplacée
+
+***
+
 
