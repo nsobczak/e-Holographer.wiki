@@ -1,0 +1,43 @@
+Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion des objets, [_Constellation_](http://www.myconstellation.io/). Le jeu relie un ou plusieurs smartphone/tablette, une pyramide holographique et le serveur constellation.
+
+Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu affiché en 3D par l’hologramme. Ce dernier est, en outre, capable de générer des animations de combat entre les pièces. Pendant une partie, une tonne d’information/de statistique est envoyée au serveur constellation.
+
+
+
+# 1.	Appli jeu 2D sur smartphone/tablette
+
+## 1.1.	Présentation
+
+Jeu d’échec en 2D sur smartphone/tablette. Le périphérique sert de télécommande, autrement dit il contrôle la projection de l’hologramme. 
+
+## 1.2.	Cahier des charges
+
+-	Appli sur smartphone - Androïd, BB… - utilisation de [_Cordova_](https://cordova.apache.org/), javascript.
+-	Déclencher le mouvement d’une pièce sur le plateau 3D de l’hologramme .
+
+
+
+# 2.	Package jeu 3D sur hologramme
+
+## 2.1.	Présentation
+Modélisation 3D du plateau d’échec, plateau projeté sous forme d’hologramme. 
+
+## 2.2.	Cahier des charges : 
+-	Etre capable de recevoir une information de l’application du smartphone = message callback en provenance du serveur constellation
+-	Etre capable de d’analyser cette information et réagir en fonction de l’information reçue selon les situations suivantes : Déplacement d’une pièce, combat entre 2 pièces (animation victoire)
+-	Générer des _state object_ vers le serveur
+
+### 2.2.1.	Caractéristique des _state object_
+Idées possibles :
+-	Nombre de pièces perdues pendant la partie
+-	Type des pièces perdues
+-	Nombre de pièces abattues/tuées
+-	Types des pièces abattues/tuées
+-	Durée moyenne entre les coups
+-	Pièce la plus souvent déplacée
+
+### 2.2.2.	Image représentant l’état du plateau de jeu
+A chaque instant, la pyramide projette l’état du plateau de jeu. Pour réaliser cela, elle doit fusionner les images unitaires des différentes pièces. Elle réalise cette action sous 4 angles différents (vues de face, de côté et de dos). Elle réunit ensuite ces 4 images sur une seule plus grande de façon à ce que l’écran puisse projeter les 4 angles de l’image.
+
+### 2.2.3.	Déclenchement des animations
+Lorsqu’un mouvement déclenche la prise d’une pièce adverse, une animation de combat est lancée avant de changer l’état du plateau de jeu, puis la fusion des images est réalisée.
