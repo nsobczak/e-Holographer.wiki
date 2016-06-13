@@ -1,60 +1,25 @@
-Concept du jeu d’échec holographique
-***
+# Concept du projecteur d’hologramme connecté
 
-# Présentation
-Il s’agit d’un jeu d’échec connecté à Constellation. Le jeu relie 1 ou plusieurs smartphone/tablette, une pyramide holographique et le serveur constellation.
-Le principe est le suivant. Le (ou les joueurs), déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu en 3D affiché par l’hologramme. Ce dernier est, en outre, capable de générer des animations de combat entre les pièces. Pendant une partie, une tonne d’information/de statistique est envoyée au serveur constellation.
+Il s’agit d’un écran affichant 4 points de vues différents d’un objet. Une pyramide en plexiglas est placée devant l’écran. Les 4 parties différentes de l’écran sont réfractées par les côtés de la pyramide et génèrent ainsi un hologramme au centre de la pyramide.
+L’écran est posé sur une armature. Au centre de la pyramide, sous l’écran est placée la pyramide.
 
-## 1.	Appli jeu 2D sur smartphone/tablette
+![L'armature et la pyramide](C:\Users\Nicolas\Documents\Ecole\ISEN\NF - informatique\Projet_fin_d'anneePyramide.PNG)
 
-### 1.1.	Présentation
+##1.	L’écran
 
-Jeu d’échec en 2D sur smartphone/tablette. Le périphérique sert de télécommande, autrement dit il contrôle la projection de l’hologramme. 
+L’écran est un au format 4/3. Il est contrôlé par une raspberry pi 3 . 
 
 
 
-### 1.2.	Cahier des charges
-
--	Appli sur smartphone - Androïd, BB… - utilisation de _Cordova_, javascript.
--	Déclencher le mouvement d’une pièce sur le plateau 3D de l’hologramme .
-
-
-
-## 2.	Package jeu 3D sur hologramme
-
-### 2.1.	Présentation
-
-Modélisation 3D du plateau d’échec, plateau projeté sous forme d’hologramme. 
+##2.	L’armature
+L’armature est en bois. Elle est constituée d’une base carrée. 4 pieds sont fixés aux coins de cette base. Au sommet de ces 4 pieds est fixé un carré vide destiné à accueillir l’écran. Afin de pouvoir accueillir plusieurs tailles d’écran différentes, nous fixons également des barres sur les diagonales du carré.
+L’armature est munie de caches fixables sur les côtés. Ces caches permettent de diminuer la luminosité ambiante et ainsi de rendre l’hologramme plus visible.
+Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accueillir la raspberry .
 
 
 
-### 2.2.	Cahier des charges : 
+##3.	La pyramide
 
--	Etre capable de recevoir une information de l’application du smartphone = message callback en provenance du serveur constellation
--	Etre capable de d’analyser cette information et réagir en fonction de l’information reçue selon les situations suivantes : Déplacement d’une pièce, combat entre 2 pièces (animation victoire)
--	Générer des state object vers le serveur
-
-#### 2.2.1.	Caractéristique des state object
-
-Idées possibles :
--	Nombre de pièces perdues pendant la partie
--	Type des pièces perdues
--	Nombre de pièces abattues/tuées
--	Types des pièces abattues/tuées
--	Durée moyenne entre les coups
--	Pièce la plus souvent déplacée
-
-
-
-#### 2.2.2.	Image représentant l’état du plateau de jeu
-
-A chaque instant, la pyramide projette l’état du plateau de jeu. Pour réaliser cela, elle doit fusionner les images unitaires des différentes pièces. Elle réalise cette action sous 4 angles différents (vues de face, de côté et de dos). Elle réunit ensuite ces 4 images sur une seule plus grande de façon à ce que l’écran puisse projeter les 4 angles de l’image.
-
-
-
-#### 2.2.3.	Déclenchement des animations
-Lorsqu’un mouvement déclenche la prise d’une pièce adverse, une animation de combat est lancée avant de changer l’état du plateau de jeu, puis la fusion des images est réalisée.
-
-***
+La pyramide est en plexiglas. Elle réfracte les images générées par l’écran. Elle est composée d’une base carrée et de 4 triangles équilatéraux. Son sommet est coupé de 2cm. Cela permet de poser l’écran de manière parallèle à la base de la pyramide.
 
 
