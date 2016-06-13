@@ -3,14 +3,14 @@ L’écran est posé sur une armature. Au centre de la pyramide, sous l’écran
 
 #1.	L’écran
 
-L’écran est un au format 4/3. Il est contrôlé par une raspberry pi 3 . 
+L’écran est un au format 4/3. Il est contrôlé par une [_raspberry pi 3_](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/). 
 
 
 
 #2.	L’armature
 L’armature est en bois. Elle est constituée d’une base carrée. 4 pieds sont fixés aux coins de cette base. Au sommet de ces 4 pieds est fixé un carré vide destiné à accueillir l’écran. Afin de pouvoir accueillir plusieurs tailles d’écran différentes, nous fixons également des barres sur les diagonales du carré.
 L’armature est munie de caches fixables sur les côtés. Ces caches permettent de diminuer la luminosité ambiante et ainsi de rendre l’hologramme plus visible.
-Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accueillir la raspberry .
+Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accueillir la [_raspberry_](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/).
 
 
 
