@@ -3,8 +3,6 @@
 Il s’agit d’un écran affichant 4 points de vues différents d’un objet. Une pyramide en plexiglas est placée devant l’écran. Les 4 parties différentes de l’écran sont réfractées par les côtés de la pyramide et génèrent ainsi un hologramme au centre de la pyramide.
 L’écran est posé sur une armature. Au centre de la pyramide, sous l’écran est placée la pyramide.
 
-![L'armature et la pyramide](C:\Users\Nicolas\Documents\Ecole\ISEN\NF - informatique\Projet_fin_d'anneePyramide.PNG)
-
 ##1.	L’écran
 
 L’écran est un au format 4/3. Il est contrôlé par une raspberry pi 3 . 
