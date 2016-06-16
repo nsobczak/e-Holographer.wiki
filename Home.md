@@ -18,4 +18,5 @@ Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accuei
 
 La pyramide est en plexiglas. Elle réfracte les images générées par l’écran. Elle est composée d’une base carrée et de 4 triangles équilatéraux. Son sommet est coupé de 2cm. Cela permet de poser l’écran de manière parallèle à la base de la pyramide.
 
+![La pyramide à hologrammes](https://github.com/nsobczak/Pyramide_hologramme_connectee/blob/BrancheSylvain/Photos/IMG_20160614_095136.jpg)
 
