@@ -7,7 +7,7 @@ Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’ap
 
 ![Le jeu d’échec holographique](https://github.com/nsobczak/e-Holographer/blob/master/Photos/IMG_20160624_115444.jpg)
 
-## 1.	Appli jeu 2D sur smartphone/tablette
+## 1.	Application du jeu 2D sur smartphone/tablette
 
 ### 1.1.	Présentation
 
