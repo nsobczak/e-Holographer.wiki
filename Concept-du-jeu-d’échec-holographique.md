@@ -5,7 +5,7 @@ Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion 
 Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu affiché en 3D par l’hologramme. Ce dernier est, en outre, capable de générer des animations de combat entre les pièces. Pendant une partie, une tonne d’information/de statistique est envoyée au serveur constellation.
 
 
-![Logo](blablabla)
+![Logo de l'appli 2D](blablabla)
 
 ## 1.	Application du jeu 2D sur smartphone/tablette
 
