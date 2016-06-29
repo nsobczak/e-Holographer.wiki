@@ -5,7 +5,7 @@ Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion 
 Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu affiché en 3D par l’hologramme. Ce dernier est, en outre, capable de générer des animations de combat entre les pièces. Pendant une partie, une tonne d’information/de statistique est envoyée au serveur constellation.
 
 
-![Le jeu d’échec holographique](https://github.com/nsobczak/e-Holographer/blob/master/Photos/JeuDechec.jpg)
+![Logo](blablabla)
 
 ## 1.	Application du jeu 2D sur smartphone/tablette
 
@@ -42,7 +42,7 @@ Idées possibles :
 #### 2.2.2.	Image représentant l’état du plateau de jeu
 A chaque instant, la pyramide projette l’état du plateau de jeu. Pour réaliser cela, elle doit fusionner les images unitaires des différentes pièces. Elle réalise cette action sous 4 angles différents (vues de face, de côté et de dos). Elle réunit ensuite ces 4 images sur une seule plus grande de façon à ce que l’écran puisse projeter les 4 angles de l’image.
 
-![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/Pyramide_hologramme_connectee/blob/master/Photos/IMG_20160616_175428.jpg)
+![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Photos/JeuDechec.jpg)
 
 #### 2.2.3.	Déclenchement des animations
 Lorsqu’un mouvement déclenche la prise d’une pièce adverse, une animation de combat est lancée avant de changer l’état du plateau de jeu, puis la fusion des images est réalisée.
