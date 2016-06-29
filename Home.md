@@ -7,7 +7,7 @@ Le e-Holographer est un objet connecté permettant d'afficher des hologrammes. I
 
 ## Caractéristiques
 
-Il s’agit d’un écran affichant 4 points de vues différents d’un objet. L'écran est positionné à plat face vers le bas, posé sur une armature. Une pyramide en plexiglas est placée en-dessous de l’écran. Les 4 parties différentes de l’écran sont réfléchies par les côtés de la pyramide et génèrent ainsi un hologramme au centre de la pyramide.
+Pour obtenir un rendu 3D avec notre e-Holographer, nous plaçons un écran affichant 4 points de vues différents d’un objet. L'écran est positionné, face vers le bas, sur une armature. Une pyramide en plexiglas est placée en-dessous de l’écran. Les 4 parties différentes de l’écran sont réfléchies par les côtés de la pyramide et génèrent ainsi un hologramme au centre de la pyramide.
 
 ###  L’écran
 
