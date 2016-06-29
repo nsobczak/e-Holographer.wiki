@@ -27,5 +27,5 @@ Notre pyramide est en plexiglas. Elle est composée de 4 triangles isocèles (Ba
 
 Pour améliorer la pyramide, on pourrait couper le sommet de la pyramide en hauteur (plan parallèle a la base). Cela permettrait de rapprocher l'écran du centre de la pyramide et ainsi d'obtenir un meilleur rendu.
 
-![La pyramide à hologrammes](https://github.com/nsobczak/Pyramide_hologramme_connectee/blob/master/Photos/IMG_20160614_095136.jpg)
+![La pyramide à hologrammes](https://github.com/nsobczak/e-Holographer/blob/master/Photos/Pyramide.png)
 
