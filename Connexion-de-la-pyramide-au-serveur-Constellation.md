@@ -33,8 +33,9 @@ Il suffit donc de créer une page web html, d'y ajouter des boutons permettant p
 
 
 ***
-Les étapes pour connecter le rapsberry à Constellation :
+Les étapes pour connecter un rapsberry à Constellation :
 - Installation de raspbian sur un raspberry 3
+- Installation de mono 3.10 ou 3.12
 - Installation d'une sentinelle constellation sur le raspberry
 - Connexion de la sentinelle au serveur de constellation
 
