@@ -48,4 +48,6 @@ A chaque instant, la pyramide projette l’état du plateau de jeu. Pour réalis
 ![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Photos/JeuDechec.jpg)
 
 #### 2.2.3.	Déclenchement des animations
+Fonctionnalité non intégrée à ce jour.
+
 Lorsqu'un mouvement déclenche la prise d’une pièce adverse, une animation de combat est lancée avant de changer l’état du plateau de jeu, puis la fusion des images est réalisée.
