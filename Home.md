@@ -16,8 +16,8 @@ L’écran est au format 4/3. Il peut être contrôlé par un [_raspberry pi 3_]
 
 
 ###  L’armature
-L’armature est principalement en bois de hêtre et en contreplaqué. Elle est constituée de 4 pieds fixés en haut et en bas par des entretoises de façon a laisser le sommet vide, sommet destiné à accueillir l’écran. Afin de pouvoir accueillir plusieurs tailles d’écran différentes, des barres sur les diagonales de la base de la pyramide, à poser au sommet ont était prévus. L’armature est munie de caches fixables sur les côtés. Ces caches permettent de diminuer la luminosité ambiante et ainsi de rendre l’hologramme plus visible.
-Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accueillir le [_raspberry_](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/).
+L’armature est principalement en bois de hêtre et en contreplaqué. Elle est constituée de 4 pieds fixés en haut et en bas par des entretoises de façon à laisser le sommet vide, sommet destiné à accueillir l’écran. Afin de pouvoir accueillir plusieurs tailles d’écran différentes, des barres sur les diagonales de la base de la pyramide, à poser au sommet ont était prévus. L’armature est munie de caches fixables sur les côtés. Ces caches permettent de diminuer la luminosité ambiante et ainsi de rendre l’hologramme plus visible.
+Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accueillir l'ordinateur et à cacher autant de câbles que possible.
 
 
 
