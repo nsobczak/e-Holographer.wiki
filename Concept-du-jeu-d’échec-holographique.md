@@ -1,4 +1,4 @@
-Pour mettre en avant les possibilités offerte par le e-Holographer, nous avons développé un jeu d'échec holographique. 
+Pour mettre en avant les possibilités offertes par le e-Holographer, nous avons développé un jeu d'échec holographique. 
 
 Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion des objets, [_Constellation_](http://www.myconstellation.io/). Le jeu relie un(e) smartphone/tablette, une pyramide holographique et le serveur constellation.
 
