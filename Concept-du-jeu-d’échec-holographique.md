@@ -14,7 +14,7 @@ Le jeu d’échec est une application en 2D disponible sur smartphone/tablette. 
 
 ### 1.2.	Caractéristiques
 
-Il s'agit d'une application web que nous avons porté sur Androïd en utilisant [_Cordova_](https://cordova.apache.org/). Cette application est une application open source disponible [_ici_](http://htmlchess.sourceforge.net/demo/example.html).
+Il s'agit d'une application web que nous avons porté sur Androïd en utilisant [_Cordova_](https://cordova.apache.org/). Cette application est une application open source disponible [ici](http://htmlchess.sourceforge.net/demo/example.html).
 
 Lorsqu'un mouvement est exécuté dans l'application, un message callback est envoyé au e-Holographer qui met alors à jour son plateau holographique en 3D.
 
