@@ -23,10 +23,12 @@ Lorsqu'un mouvement est exécuté dans l'application, un message callback est en
 ## 2.	Package jeu 3D sur hologramme
 
 ### 2.1.	Présentation
-Pour réaliser notre jeu d'échec holographique nous récupérons un modèle 3D open source réalisé avec le logiciel _Blender_. Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html) 
+Pour réaliser notre jeu d'échec holographique nous récupérons un modèle 3D open source réalisé avec le logiciel [_Blender_](https://www.blender.org/) . Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html).
 
-### 2.2.	Caractéristiques
--	Etre capable de recevoir une information de l’application du smartphone = message callback en provenance du serveur constellation
+### 2.2.	Caractéristiques du package
+Nous avons réalisé notre package en python. Notre package contient des message callbacks. Un de nos message callbacks met à jour la position des pièces du plateau. Il suffit donc d'utiliser la fonction sendmessage() dans le fichier javascript de notre application 2D pour mettre à jour la position des pièces sur notre plateau holographique.
+
+
 -	Etre capable de d’analyser cette information et réagir en fonction de l’information reçue selon les situations suivantes : Déplacement d’une pièce, combat entre 2 pièces (animation victoire)
 -	Générer des _state object_ vers le serveur
 
