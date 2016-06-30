@@ -23,7 +23,7 @@ Lorsqu'un mouvement est exécuté dans l'application, un message callback est en
 ## 2.	Package jeu 3D sur hologramme
 
 ### 2.1.	Présentation
-Modélisation 3D du plateau d’échec, plateau projeté sous forme d’hologramme. 
+Pour réaliser notre jeu d'échec holographique nous récupérons un modèle 3D open source réalisé avec le logiciel _Blender_. Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html) 
 
 ### 2.2.	Caractéristiques
 -	Etre capable de recevoir une information de l’application du smartphone = message callback en provenance du serveur constellation
