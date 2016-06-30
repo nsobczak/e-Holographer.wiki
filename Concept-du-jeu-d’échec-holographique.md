@@ -28,12 +28,13 @@ Pour réaliser notre jeu d'échec holographique nous récupérons un modèle 3D 
 ### 2.2.	Caractéristiques du package
 Nous avons réalisé notre package en python. Notre package contient des message callbacks. Un de nos message callbacks met à jour la position des pièces du plateau. Il suffit donc d'utiliser la fonction sendmessage() dans le fichier javascript de notre application 2D pour mettre à jour la position des pièces sur notre plateau holographique.
 
-
--	Etre capable de d’analyser cette information et réagir en fonction de l’information reçue selon les situations suivantes : Déplacement d’une pièce, combat entre 2 pièces (animation victoire)
--	Générer des _state object_ vers le serveur
-
 #### 2.2.1.	Caractéristique des _state object_
-Idées possibles :
+
+Nous avons créé un state object qui affiche l'état de la connexion lorsque la package est déployé sur une sentinelle et qu'il est connecté à _Constellation_.
+
+Nous aimerions créer des _state object_ permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
+
+Idées de _state object_ possibles :
 -	Nombre de pièces perdues pendant la partie
 -	Type des pièces perdues
 -	Nombre de pièces abattues/tuées
@@ -47,4 +48,4 @@ A chaque instant, la pyramide projette l’état du plateau de jeu. Pour réalis
 ![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Photos/JeuDechec.jpg)
 
 #### 2.2.3.	Déclenchement des animations
-Lorsqu’un mouvement déclenche la prise d’une pièce adverse, une animation de combat est lancée avant de changer l’état du plateau de jeu, puis la fusion des images est réalisée.
+Lorsqu'un mouvement déclenche la prise d’une pièce adverse, une animation de combat est lancée avant de changer l’état du plateau de jeu, puis la fusion des images est réalisée.
