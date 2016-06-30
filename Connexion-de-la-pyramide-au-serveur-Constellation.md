@@ -19,7 +19,7 @@ Pour contrôler un hologramme, il faut réaliser une application en 2 parties. N
 
 ### Package e-Holographer
 
-Pour chaque application créé, il faut créer un package à déployer sur le e-Holographer.
+Pour chaque application créée, il faut créer un package à déployer sur le e-Holographer.
 
 Si l'on utilise un rapsberry, il est nécessaire de créer le package en python. Si l'on utilise un ordinateur, il est possible de créer le package dans plusieurs langages, notamment en python. Il est donc préférable de créer le package en python afin de pouvoir l'utiliser sur plusieurs systèmes d'exploitation et plusieurs types d'ordinateur.
 
