@@ -2,7 +2,7 @@ Pour mettre en avant les possibilités offertes par le e-Holographer, nous avons
 
 Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion des objets, [_Constellation_](http://www.myconstellation.io/). Le jeu relie un(e) smartphone/tablette, le e-Holographer et le serveur constellation.
 
-Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu affiché en 3D par l’hologramme. Ce dernier est, en outre, capable de générer des animations de combat entre les pièces. Pendant une partie, une tonne d’information/de statistique est envoyée au serveur constellation.
+Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu affiché en 3D par l’hologramme.
 
 ![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Echec%202D%20-%20application/e-Holographer%20-%20ChessGame%20icon.png)
 
