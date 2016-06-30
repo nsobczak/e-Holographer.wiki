@@ -4,7 +4,6 @@ Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion 
 
 Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu affiché en 3D par l’hologramme. Ce dernier est, en outre, capable de générer des animations de combat entre les pièces. Pendant une partie, une tonne d’information/de statistique est envoyée au serveur constellation.
 
-
 ![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Echec%202D%20-%20application/e-Holographer%20-%20ChessGame%20icon.png)
 
 ## 1.	Application du jeu 2D sur smartphone/tablette
@@ -13,10 +12,11 @@ Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’ap
 
 Le jeu d’échec est une application en 2D disponible sur smartphone/tablette. Le périphérique sert de télécommande, autrement dit il contrôle la projection de l’hologramme sur le e-Holographer. 
 
-### 1.2.	Cahier des charges
+### 1.2.	Caractéristiques
 
--	Appli sur smartphone - Androïd, BB… - utilisation de [_Cordova_](https://cordova.apache.org/), javascript.
--	Déclencher le mouvement d’une pièce sur le plateau 3D de l’hologramme .
+Il s'agit d'une application web que nous avons porté sur Androïd en utilisant [_Cordova_](https://cordova.apache.org/). Cette application est une application open source disponible [_ici_](http://htmlchess.sourceforge.net/demo/example.html).
+
+Lorsqu'un mouvement est exécuté dans l'application, un message callback est envoyé au e-Holographer qui met alors à jour son plateau holographique en 3D.
 
 
 
