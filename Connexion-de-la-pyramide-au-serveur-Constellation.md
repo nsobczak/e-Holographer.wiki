@@ -1,13 +1,13 @@
 #	Connecter au serveur Constellation
 
 
-## Le choix de l'ordinateur qui controle le e-Holographer
+## Le choix de l'ordinateur qui contrôle le e-Holographer
 
-Le e-Holographer peut-être contrôllé par un Raspberry ou par un plus gros pc tournant sous Windows.
+Le e-Holographer peut-être contrôlé par un Raspberry ou par un plus gros pc tournant sous Windows.
 
-Typiquement, pour afficher de simples images, un raspberry suffit. Pour interragir avec des vidéos, nous recommandons plutôt d'utiliser un ordinateur avec une garte graphique. Nous avons conçu notre e-Holographer avec un tiroir, nous pouvons nous permettre d'y placer un ordinateur fixe (puissant).
+Typiquement, pour afficher de simples images, un raspberry suffit. Pour interagir avec des vidéos, nous recommandons plutôt d'utiliser un ordinateur avec une carte graphique. Nous avons conçu notre e-Holographer avec un tiroir, nous pouvons nous permettre d'y placer un ordinateur fixe (puissant).
 
-Dans les 2 cas, il suffit de brancher l'écran avec un cable vga ou hdmi suivant le moniteur choisi.
+Dans les 2 cas, il suffit de brancher l'écran avec un câble VGA ou HDMI suivant le moniteur choisi.
 
 
 
