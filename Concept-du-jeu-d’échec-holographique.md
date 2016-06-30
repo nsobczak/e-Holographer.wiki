@@ -25,7 +25,7 @@ Lorsqu'un mouvement est exécuté dans l'application, un message callback est en
 ### 2.1.	Présentation
 Modélisation 3D du plateau d’échec, plateau projeté sous forme d’hologramme. 
 
-### 2.2.	Cahier des charges : 
+### 2.2.	Caractéristiques
 -	Etre capable de recevoir une information de l’application du smartphone = message callback en provenance du serveur constellation
 -	Etre capable de d’analyser cette information et réagir en fonction de l’information reçue selon les situations suivantes : Déplacement d’une pièce, combat entre 2 pièces (animation victoire)
 -	Générer des _state object_ vers le serveur
