@@ -39,7 +39,7 @@ Idées de _state object_ possibles :
 -	Type des pièces perdues
 -	Nombre de pièces abattues/tuées
 -	Types des pièces abattues/tuées
--	Durée moyenne entre les coups
+-	Durée moyenne pour réaliser un coup
 -	Pièce la plus souvent déplacée
 
 #### 2.2.2.	Image représentant l’état du plateau de jeu
