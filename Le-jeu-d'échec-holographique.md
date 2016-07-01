@@ -8,9 +8,11 @@ Nous voulons qu'à chaque déplacement de pièce les informations de mise à jou
 
 #### Le html
 Afin de connecter notre application à Constellation, nous allons avoir besoin d'ajouter 3 bibliothèques dans notre code :
-`<script type="text/javascript" src="scripts/jquery-2.1.3.min.js"></script>
+``
+<script type="text/javascript" src="scripts/jquery-2.1.3.min.js"></script>
 <script type="text/javascript" src="scripts/jquery.signalR-2.2.0.min.js"></script>
-<script type="text/javascript" src="scripts/Constellation-1.8.0.js"></script>`
+<script type="text/javascript" src="scripts/Constellation-1.8.0.js"></script>
+``
 
 
 ### Le jeu d'échec 3D
