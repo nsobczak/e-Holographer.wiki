@@ -4,7 +4,7 @@ Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion 
 
 Le principe est le suivant : Le (ou les joueurs) déplace ses pièces sur l’application smartphone réalisée en 2D. Les déplacements sont alors répercutés sur le jeu affiché en 3D par l’hologramme.
 
-![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Echec%202D%20-%20application/e-Holographer%20-%20ChessGame%20icon.png)
+![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Le%20jeu%20d'%C3%A9chec%20holographique/Application%20de%20contr%C3%B4le%20-%20Echec%202D/e-Holographer%20-%20ChessGame%20icon.png)
 
 ## 1.	Application du jeu 2D sur smartphone/tablette
 
