@@ -21,7 +21,7 @@ Dans le body de notre html nous ajoutons une ligne pour indiquer l'état de la c
 &lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; à &lt;i&gt;constellation&lt;/i&gt; &lt;/p&gt;
 </pre> 
 
-Nous modifions également la partie javascript incluse dans notre head du html. 
+Il faut maintenant lié cette ligne à Constellation. Nous modifions donc la partie javascript incluse dans le head de notre html.
 
 <pre class="lang:js decode:true " >
 // Constellation
@@ -41,6 +41,23 @@ constellation.connection.stateChanged(function (change) {
     }
 });
 </pre>
+
+Désormais, dès que nous lancerons la connexion à constellation, cette ligne affichera "connecte à constellation". Pour lancer la connexion, nous définirons une fonction setConnectionToConstellation() dans notre javascript. Nous appellerons cette fonction dans la fonction initChess() de la partie javascript du head de notre html :
+
+<pre class="lang:js decode:true " >
+function initChess() {
+    chess.setConnectionToConstellation(constellation);   //démarre la connexion à constellation
+    chess.useAI(document.chessCtrl1.useAI.checked);
+    chess.setPromotion(document.chessCtrl1.selPromo.selectedIndex);
+    chess.setFrameRate(Math.abs(Number(document.chessCtrl2.frameRateCtrl.value)) || 1000);
+    chess.setSide(document.chessCtrl2.selSide.selectedIndex);
+    chess.useKeyboard(document.chessCtrl2.KeybCtrl.checked);
+    chess.placeById("chessDesk");
+    document.chessCtrl1.plyDepthCtrl.value = "0";
+    chess.setView(1);
+    pressVwBtn(1);
+}
+</pre> 
 
 
 ### Le jeu d'échec 3D
