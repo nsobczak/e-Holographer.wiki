@@ -15,6 +15,32 @@ Afin de connecter notre application à Constellation, nous allons avoir besoin d
 &lt;script type="text/javascript" src="scripts/Constellation-1.8.0.js"&gt;&lt;/script&gt;
 </pre> 
 
+Dans le body de notre html nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. Nous l'ajoutons juste après le titre.
+
+<pre class="lang:html decode:true " >
+<p> <b>Etat :</b> <span id="state">Non connecte</span> à <i>constellation</i> </p>
+</pre> 
+
+Nous modifions également la partie javascript incluse dans notre head du html. 
+
+<pre class="lang:js decode:true " >
+// Constellation
+
+constellation = $.signalR.createConstellationConsumer(
+    "http://nicolas:8088", "1a6afb7aef6ed90fbf767e3a19df75267d489660", "DemoConstellation");
+// ^ variable globale
+
+constellation.connection.stateChanged(function (change) {
+    if (change.newState === $.signalR.connectionState.connected) {
+        $("#state").text("Connecte");
+        constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] },
+            'InfosConnection', '');
+    }
+    else {
+        $("#state").text("Non connecte");
+    }
+});
+</pre>
 
 
 ### Le jeu d'échec 3D
