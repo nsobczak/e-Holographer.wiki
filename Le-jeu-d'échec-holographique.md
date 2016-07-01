@@ -17,8 +17,8 @@ Afin de connecter notre application à Constellation, nous allons avoir besoin d
 
 Dans le body de notre html nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. Nous l'ajoutons juste après le titre.
 
-<pre class="lang:xhtml decode:true " >
-<p> <b>Etat :</b> <span id="state">Non connecte</span> à <i>constellation</i> </p>
+<pre class="lang:js decode:true " >
+&lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; à &lt;i&gt;constellation&lt;/i&gt; &lt;/p&gt;
 </pre> 
 
 Nous modifions également la partie javascript incluse dans notre head du html. 
@@ -27,7 +27,7 @@ Nous modifions également la partie javascript incluse dans notre head du html.
 // Constellation
 
 constellation = $.signalR.createConstellationConsumer(
-    "<URI du serveur constellation>", "<clé d'accès au serveur Constellation>", "<Friendly name>");	// à remplacer par les infos relatives à votre serveur Constellation
+    "&lt;URI du serveur constellation&gt;", "&lt;clé d'accès au serveur Constellation&gt;", "&lt;Friendly name&gt;");	// à remplacer par les infos relatives à votre serveur Constellation
 // ^ variable globale
 
 constellation.connection.stateChanged(function (change) {
