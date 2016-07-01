@@ -17,7 +17,7 @@ Afin de connecter notre application à Constellation, nous allons avoir besoin d
 
 Dans le body de notre html nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. Nous l'ajoutons juste après le titre.
 
-<pre class="lang:js decode:true " >
+<pre class="lang:xhtml decode:true " >
 <p> <b>Etat :</b> <span id="state">Non connecte</span> à <i>constellation</i> </p>
 </pre> 
 
