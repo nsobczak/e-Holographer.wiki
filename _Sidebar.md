@@ -1,25 +1,7 @@
-# Contrôler des hologramme grâce à Constellation et au e-Holographer
+* [Caractéristiques du e-Holographer](https://github.com/nsobczak/e-Holographer/wiki)``
 
-## Caractéristiques du e-Holographer
-###  L’écran
-###  L’armature
-###  La pyramide
+* [Connecter le e-Holographer au serveur Constellation](https://github.com/nsobczak/e-Holographer/wiki/Connexion-du-e-Holographer-au-serveur-Constellation) 
 
-## Connecter le e-Holographer au serveur Constellation
-### Le choix de l'ordinateur qui contrôle le e-Holographer
-### Interagir avec le e-Holographer
-#### Package e-Holographer
-#### Application de contrôle
+* [Votre 1ère application pour e-Holographer](https://github.com/nsobczak/e-Holographer/wiki/Votre-1%C3%A8re-application-pour-e-Holographer)
 
-## Votre 1ère application pour e-Holographer
-### Quelles vidéos ?
-### Le package
-### L'application de contrôle
-### Et pour les images alors ?
-### Conclusion
-
-## Le jeu d'échec holographique
-### L'application de contrôle (jeu d'échec 2D)
-### Le jeu d'échec 3D
-#### Les scripts python
-#### Le package
+* [Le jeu d'échec holographique](https://github.com/nsobczak/e-Holographer/wiki/Le-jeu-d'%C3%A9chec-holographique)
