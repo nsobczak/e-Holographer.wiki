@@ -27,7 +27,7 @@ Nous modifions également la partie javascript incluse dans notre head du html.
 // Constellation
 
 constellation = $.signalR.createConstellationConsumer(
-    "http://nicolas:8088", "1a6afb7aef6ed90fbf767e3a19df75267d489660", "DemoConstellation");
+    "<URI du serveur constellation>", "<clé d'accès au serveur Constellation>", "<Friendly name>");	// à remplacer par les infos relatives à votre serveur Constellation
 // ^ variable globale
 
 constellation.connection.stateChanged(function (change) {
