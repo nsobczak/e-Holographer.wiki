@@ -116,6 +116,12 @@ def FinDuJeu():
 
 Nous avons créé un state object qui affiche l'état de la connexion lorsque la package est déployé sur une sentinelle et qu'il est connecté à _Constellation_.
 
+<pre class="lang:python decode:true " >
+def OnStart():
+    #State Object
+    Constellation.PushStateObject("Holographer", { "Sender": "Holographer" }, "Info", { "Device_Id": "RPi", "Etat du package":"lancé" })
+</pre>
+
 Nous aimerions créer des _state object_ permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
 
 Idées de _state object_ possibles :
@@ -161,9 +167,13 @@ return {
 
 Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir jouer à notre jeu depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [_Cordova_](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
 
-Comme pour la création de notre 1ère application, il faut inclure le fichier html dans l'html de Cordova. Cependant, cette fois-ci nous avons un javascript indépendant. Il faut l'inclure dans le index.js de Cordova. Pour cela, la fonction onDeviceReady() va nous aider...
+Comme pour la création de notre 1ère application, il faut inclure le fichier html dans l'html de Cordova. Cependant, cette fois-ci nous avons un javascript indépendant. Il faut simplement l'appeler dans le html.
 
-Le logo de notre application :
+<pre class="lang:js decode:true " >
+&lt;script type="text/ecmascript" src="scripts/chess.js"&gt;&lt;/script&gt;
+</pre>
+
+Nous créons un logo pour notre application. Il remplacera le logo proposé par défaut par Cordova :
 
 ![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Le%20jeu%20d'%C3%A9chec%20holographique/Application%20de%20contr%C3%B4le%20-%20Echec%202D/e-Holographer%20-%20ChessGame%20icon.png)
 
