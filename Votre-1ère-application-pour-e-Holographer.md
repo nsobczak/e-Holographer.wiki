@@ -25,7 +25,11 @@ On va simplement choisir de lancer une vidéo ou une autre.
 
 ### L'application de contrôle
 
-Notre application de contrôle est une simple page application web. Nous créons d'abord une page html avec un titre. Afin de connecter notre application à Constellation, nous incluons les scripts de Constellation dans notre code :
+Notre application de contrôle est une simple application web. Nous la transformerons ensuite en une application pour smartphone/tablette avec [_Cordova_](https://cordova.apache.org/)
+
+#### L'application web
+
+Nous créons d'abord une page html avec un titre. Afin de connecter notre application à Constellation, nous incluons les scripts de Constellation dans notre code :
 
 <pre class="lang:js decode:true " >
 &lt;script type="text/javascript" src="scripts/jquery-2.1.3.min.js"&gt;&lt;/script&gt;
@@ -40,22 +44,41 @@ Nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. 
 &lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; a &lt;i&gt;Constellation&lt;/i&gt; &lt;/p&gt;
 </pre> 
 
-Il faut maintenant lier cette ligne à Constellation. Nous modifions donc la partie javascript incluse dans le head de notre html.
+Il faut maintenant lier cette ligne à Constellation. Nous créons donc une partie javascript que nous plaçons dans le body de notre page.
 
+ 
+ 
+ 
+ 
 <pre class="lang:js decode:true " >
-var = constellation = $.signalR.createConstellationConsumer(
-    "&lt;URI du serveur constellation&gt;", "&lt;clé d'accès au serveur Constellation&gt;", "&lt;Friendly name&gt;");	// à remplacer par les infos relatives à votre serveur Constellation
+&lt;!--====== Javascript ======--&gt;
+&lt;script type="text/javascript"&gt;
 
-constellation.connection.stateChanged(function (change) {
-    if (change.newState === $.signalR.connectionState.connected) {
-        $("#state").text("Connecte");
-    }
-    else {
-        $("#state").text("Non connecte");
-    }
-});
-</pre>
+    // Constellation
+    var constellation = $.signalR.createConstellationConsumer("&lt;URI du serveur constellation&gt;", "&lt;clé d'accès au serveur Constellation&gt;", "&lt;Friendly name&gt;");	// A remplacer pas les infos correspondant au serveur Constellation
+    
 
+    constellation.connection.stateChanged(function (change) {
+        if (change.newState === $.signalR.connectionState.connected) {
+            $("#state").text("Connecte");
+            constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] },
+                'InfosConnection', '');
+        }
+        else {
+            $("#state").text("Non connecte");
+        }
+    });
+
+    constellation.connection.start();
+
+&lt;/script&gt;
+</pre> 
+
+
+
+
+
+Ce code permet de se connecter à constellation et de lier l'état notre ligne qui nous informe sur l'état de la connexion.
 
 Nous allons maintenant ajouter à notre page 2 boutons permettant de lancer des vidéos : 
 
@@ -82,6 +105,12 @@ Nous obtenons alors le résultat suivant :
 
 ![Ma 1ère application pour e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Ma%201%C3%A8re%20application%20pour%20e-Holographer.PNG)
 
+
+#### L'application pour Smartphone/Tablette
+
+Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir contrôler le lancement de nos hologrammes depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [_Cordova_](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
+
+Nous devons inclure notre html dans celui générer par Cordova. Nous incluons notre javascript dans la fonction "ondeviceready" du javascript de Cordova.
 
 
 ### Et pour les images alors ?

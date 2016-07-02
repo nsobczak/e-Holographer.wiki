@@ -73,7 +73,7 @@ return {
 
 #### L'application pour smartphone/tablette
 
-Nous avons une application web qui fonctionne, mais nous souhaitons pourvoir jouer à notre jeu depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [_Cordova_](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
+Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir jouer à notre jeu depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [_Cordova_](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
 
 Le logo de notre application :
 
