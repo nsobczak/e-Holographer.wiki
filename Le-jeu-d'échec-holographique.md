@@ -35,9 +35,79 @@ import FusionImagesCreationPlateau
 
 ##### Les message callbacks
 
-Le message callback principal est celui de la mise à jour du plateau. Lorsqu'un mouvement est exécuté dans l'application Androïd, le message est envoyé au e-Holographer qui met alors à jour son plateau holographique en 3D. Il prend en paramètre les numéros correspondant aux cases de départ et d'arrivée de la dernière pièce jouée (0 et 0 pour initialiser le plateau la 1ère fois). Il suffit donc d'utiliser la fonction sendmessage() dans le fichier javascript de notre application 2D pour mettre à jour la position des pièces sur notre plateau holographique.
+Nous utilisons des message callbacks pour utiliser interagir avec la projection du e-Holographer.
+
+Nous créons un 1ère message callback qui sera appelé lorsque nous connecterons notre application à Constellation. Il s'agit simplement de générer un log dans la console de notre serveur.
+  
+<pre class="lang:python decode:true " >
+#Connexion démarrée
+@Constellation.MessageCallback()
+def InfosConnection():
+    "Bouton qui écrit 'connecté' dans la console log"
+
+    Constellation.WriteInfo("Holographer connecté à Constellation")
+</pre>
+
+
+Le message callback principal est celui de la mise à jour du plateau. Lorsqu'un mouvement est exécuté dans l'application Androïd, le message est envoyé au e-Holographer qui met alors à jour son plateau holographique en 3D. Il prend en paramètres les numéros correspondant aux cases de départ et d'arrivée de la dernière pièce jouée (0 et 0 pour initialiser le plateau la 1ère fois). Par la suite, il suffira donc d'utiliser la fonction sendmessage() dans le fichier javascript de notre application 2D pour mettre à jour la position des pièces sur notre plateau holographique.
+
+<pre class="lang:python decode:true " >
+#En cours de jeu
+@Constellation.MessageCallback()
+def MAJPlateau(caseDeDepart, caseDarrivee):
+    "Bouton qui génère le plateau suivant à partir de 2 integer - mettre 0, 0 pour générer le plateau initial"
+
+    Constellation.WriteInfo( "MAJ du plateau lancee | [case de depart = " + str(caseDeDepart) + " | case d'arrivee = " + str(caseDarrivee) + "]" )
+
+    if (caseDeDepart == 0 and caseDarrivee == 0):
+        #Creation du plateau de départ quand on est en cours de jeu
+        Constellation.WriteInfo( "Initialisation du plateau" )
+        MAJPlateau(0, 0)
+        
+        #Fermeture d'une eventuelle image
+        os.system( "kill " + str(IdProcI) )
+
+        #Affichage de l'image
+        IdProcI = showImage(cheminScriptImage)
+
+        Constellation.WriteInfo("Génération du plateau terminée")
+
+    else:
+        #Mise A Jour (MAJ) de la position des pieces sur le plateau
+        MAJPlateau(caseDeDepart, caseDarrivee)
+
+        #Fermeture d'une eventuelle image
+        os.system( "kill " + str(IdProcI) )
+
+        #Affichage de l'image
+        IdProcI = showImage(cheminScriptImage)
+        
+        Constellation.WriteInfo("Maj plateau terminée")
+</pre>
 
 Par la suite nous souhaiterions déclencher des animations de combats lorsqu'un mouvement engendre la prise d’une pièce adverse. Cependant nous n'avons pas encore intégré cette fonctionnalité. Il s'agirait simplement d'un message callback qui lirait une vidéo.
+
+<pre class="lang:python decode:true " >
+#A utiliser quand on aura cree des animations pour les combats entre les différentes pièces
+@Constellation.MessageCallback()
+def AnimationCombat():
+    "Bouton qui lance une animation de combat"
+
+    Constellation.WriteInfo("Animation de combat lancée")
+</pre>
+
+Lorsque la partie est finie, nous voulons écrire un warning dans la console de notre serveur Constellation.
+
+<pre class="lang:python decode:true " >
+#Fin du jeu
+@Constellation.MessageCallback()
+def FinDuJeu():
+    "Bouton qui signale la fin du jeu"
+
+    Constellation.WriteWarn("Game Over")
+</pre>
+
+
 
 ##### Les state object
 
