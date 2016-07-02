@@ -75,9 +75,6 @@ Il faut maintenant lier cette ligne à Constellation. Nous créons donc une part
 </pre> 
 
 
-
-
-
 Ce code permet de se connecter à constellation et de lier notre ligne qui nous informe sur l'état de la connexion.
 
 Nous allons maintenant ajouter à notre page 2 boutons permettant de lancer des vidéos : 

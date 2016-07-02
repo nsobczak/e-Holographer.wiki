@@ -11,42 +11,9 @@ Pour réaliser notre application de contrôle nous souhaitons utiliser un jeu d'
 Nous voulons qu'à chaque déplacement de pièce les informations de mise à jour soient envoyées à notre package par l'intermédiaire de message callback. 
 
 #### Le html
-Afin de connecter notre application à Constellation, nous allons avoir besoin d'ajouter 3 bibliothèques dans notre code :
+Afin de connecter notre application à Constellation, nous réalisons ce que nous avons déjà fait pour notre 1ère application, à savoir ajouter les bibliothèques et lancer la connexion à constellation. La différence est qu'ici le javascript se situe dans le head de notre html. De plus, nous ne démarrons pas la connexion à constellation à la fin de ce javascript.
 
-<pre class="lang:js decode:true " >
-&lt;script type="text/javascript" src="scripts/jquery-2.1.3.min.js"&gt;&lt;/script&gt;
-&lt;script type="text/javascript" src="scripts/jquery.signalR-2.2.0.min.js"&gt;&lt;/script&gt;
-&lt;script type="text/javascript" src="scripts/Constellation-1.8.0.js"&gt;&lt;/script&gt;
-</pre> 
-
-Dans le body de notre html nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. Nous l'ajoutons juste après le titre.
-
-<pre class="lang:js decode:true " >
-&lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; à &lt;i&gt;constellation&lt;/i&gt; &lt;/p&gt;
-</pre> 
-
-Il faut maintenant lier cette ligne à Constellation. Nous modifions donc la partie javascript incluse dans le head de notre html.
-
-<pre class="lang:js decode:true " >
-// Constellation
-
-constellation = $.signalR.createConstellationConsumer(
-    "&lt;URI du serveur constellation&gt;", "&lt;clé d'accès au serveur Constellation&gt;", "&lt;Friendly name&gt;");	// à remplacer par les infos relatives à votre serveur Constellation
-// ^ variable globale
-
-constellation.connection.stateChanged(function (change) {
-    if (change.newState === $.signalR.connectionState.connected) {
-        $("#state").text("Connecte");
-        constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] },
-            'InfosConnection', '');
-    }
-    else {
-        $("#state").text("Non connecte");
-    }
-});
-</pre>
-
-Désormais, dès que nous lancerons la connexion à constellation, cette ligne affichera "connecte à constellation". Pour lancer la connexion, nous définirons une fonction setConnectionToConstellation() dans notre javascript. Nous appellerons cette fonction dans la fonction initChess() de la partie javascript du head de notre html :
+Pour lancer la connexion, nous définirons une fonction setConnectionToConstellation() dans notre javascript. Nous appellerons cette fonction dans la fonction initChess() de la partie javascript du head de notre html :
 
 <pre class="lang:js decode:true " >
 function initChess() {
