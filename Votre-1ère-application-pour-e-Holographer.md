@@ -25,7 +25,22 @@ On va simplement choisir de lancer une vidéo ou une autre.
 
 ### L'application de contrôle
 
-Notre application de contrôle est une simple page application web. Nous créons d'abord une page html avec un titre et 2 boutons. Dans cette page, nous incluons les scripts de Constellation, notre js...
+Notre application de contrôle est une simple page application web. Nous créons d'abord une page html avec un titre. Afin de connecter notre application à Constellation, ous incluons les scripts de Constellation dans notre code :
+
+<pre class="lang:js decode:true " >
+&lt;script type="text/javascript" src="scripts/jquery-2.1.3.min.js"&gt;&lt;/script&gt;
+&lt;script type="text/javascript" src="scripts/jquery.signalR-2.2.0.min.js"&gt;&lt;/script&gt;
+&lt;script type="text/javascript" src="scripts/Constellation-1.8.0.js"&gt;&lt;/script&gt;
+</pre> 
+
+Nous allons maintenant ajouter 2 boutons à notre page : 
+
+<pre style='color:#000020;background:#f6f8ff;'><span style='color:#595979; '>&lt;!--</span>Constellation<span style='color:#308080; '>--</span><span style='color:#308080; '>></span>
+<span style='color:#308080; '>&lt;</span>p<span style='color:#308080; '>></span> <span style='color:#308080; '>&lt;</span>b<span style='color:#308080; '>></span>Etat <span style='color:#406080; '>:</span><span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>b<span style='color:#308080; '>></span> <span style='color:#308080; '>&lt;</span>span id<span style='color:#308080; '>=</span><span style='color:#800000; '>"</span><span style='color:#1060b6; '>state</span><span style='color:#800000; '>"</span><span style='color:#308080; '>></span>Non connecte<span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>span<span style='color:#308080; '>></span> a <span style='color:#308080; '>&lt;</span>i<span style='color:#308080; '>></span>Constellation<span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>i<span style='color:#308080; '>></span> <span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>p<span style='color:#308080; '>></span>
+
+<span style='color:#308080; '>&lt;</span>button id<span style='color:#308080; '>=</span><span style='color:#800000; '>"</span><span style='color:#1060b6; '>demoPushVideo1</span><span style='color:#800000; '>"</span><span style='color:#308080; '>></span>Push <span style='color:#008c00; '>1</span><span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>button<span style='color:#308080; '>></span>
+<span style='color:#308080; '>&lt;</span>button id<span style='color:#308080; '>=</span><span style='color:#800000; '>"</span><span style='color:#1060b6; '>demoPushVideo2</span><span style='color:#800000; '>"</span><span style='color:#308080; '>></span>Push <span style='color:#008c00; '>2</span><span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>button<span style='color:#308080; '>></span>
+</pre>
 
 Nous lions ces 2 boutons dans notre javascript.
 
