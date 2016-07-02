@@ -38,4 +38,6 @@ Une fois les différentes parties créées, il ne reste plus qu'à les réunir. 
 ![e-Holographer_sans_ecran](https://github.com/nsobczak/e-Holographer/blob/master/Images/e-Holographer.png) 
 Il ne reste ensuite plus qu'à placer l'écran par dessus.
 
+Pour rendre le e-Holographer plus esthétique il est possible d'en peindre l'extérieur dans n'importe quelle couleur, mais il vaut mieux garder l'intérieur en noir afin de mieux distinguer les hologrammes.
+
 
