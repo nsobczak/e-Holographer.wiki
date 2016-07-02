@@ -30,6 +30,7 @@ La 1ère chose à faire eest d'importer les bibliothèque dont nous aurons besoi
 import Constellation
 import ScriptRpi
 import FusionImagesCreationPlateau
+import os
 </pre> 
 
 
