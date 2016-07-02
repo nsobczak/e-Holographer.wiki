@@ -9,6 +9,8 @@ Le e-Holographer est un objet connecté permettant d'afficher des hologrammes. I
 
 Pour obtenir un rendu 3D avec notre e-Holographer, nous plaçons un écran affichant 4 points de vue différents d’un objet. L'écran est positionné, face vers le bas, sur une armature. Une pyramide en plexiglas est placée en-dessous de l’écran. Les 4 parties différentes de l’écran sont réfléchies par les côtés de la pyramide et génèrent ainsi un hologramme au centre de la pyramide.
 
+![Schéma e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Sch%C3%A9ma%20e-Holographer.png)
+
 ###  L’écran
 
 L’écran est au format 4/3. Il peut être contrôlé par un [_raspberry pi 3_](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ou par n'importe quel ordinateur.
