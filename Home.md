@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Le e-Holographer est un objet connecté permettant d'afficher des hologrammes. Il peut être intégré dans toutes sortes d'applications. Nous utilisons la plateforme d’interconnexion des objets, [Constellation](http://www.myconstellation.io/)
+Le e-Holographer est un objet connecté permettant d'afficher des hologrammes. Il peut être intégré dans toutes sortes d'applications. Nous utilisons la plateforme d’interconnexion des objets, [Constellation](http://www.myconstellation.io/).
 
 ## Caractéristiques
 
