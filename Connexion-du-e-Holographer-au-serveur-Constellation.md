@@ -15,7 +15,7 @@ Dans les 2 cas, il suffit de brancher l'écran avec un câble VGA ou HDMI suivan
 
 Pour contrôler un hologramme, il faut réaliser une application en 2 parties. Nous avons un package déployé sur la sentinelle e-Holographer et une application sur smartphone/tablette pour contrôler notre package. L'application est optionnelle mais elle permet à l'utilisateur d'avoir une interface de contrôle plus sympathique et modifiable à volonté.
 
-
+![Interaction avec le e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Sch%C3%A9ma%20appli%2Cconstellation%2Cpackage.png)
 
 ### Package e-Holographer
 
