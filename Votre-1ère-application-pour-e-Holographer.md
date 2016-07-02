@@ -45,10 +45,6 @@ Nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. 
 </pre>
 
 Il faut maintenant lier cette ligne à Constellation. Nous créons donc une partie javascript que nous plaçons dans le body de notre page.
-
- 
- 
- 
  
 <pre class="lang:js decode:true " >
 &lt;!--====== Javascript ======--&gt;
