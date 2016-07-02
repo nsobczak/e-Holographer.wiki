@@ -33,16 +33,49 @@ Notre application de contrôle est une simple page application web. Nous créons
 &lt;script type="text/javascript" src="scripts/Constellation-1.8.0.js"&gt;&lt;/script&gt;
 </pre> 
 
-Nous allons maintenant ajouter 2 boutons à notre page : 
 
-<pre style='color:#000020;background:#f6f8ff;'><span style='color:#595979; '>&lt;!--</span>Constellation<span style='color:#308080; '>--</span><span style='color:#308080; '>></span>
-<span style='color:#308080; '>&lt;</span>p<span style='color:#308080; '>></span> <span style='color:#308080; '>&lt;</span>b<span style='color:#308080; '>></span>Etat <span style='color:#406080; '>:</span><span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>b<span style='color:#308080; '>></span> <span style='color:#308080; '>&lt;</span>span id<span style='color:#308080; '>=</span><span style='color:#800000; '>"</span><span style='color:#1060b6; '>state</span><span style='color:#800000; '>"</span><span style='color:#308080; '>></span>Non connecte<span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>span<span style='color:#308080; '>></span> a <span style='color:#308080; '>&lt;</span>i<span style='color:#308080; '>></span>Constellation<span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>i<span style='color:#308080; '>></span> <span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>p<span style='color:#308080; '>></span>
+Nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. Nous l'ajoutons juste après le titre.
 
-<span style='color:#308080; '>&lt;</span>button id<span style='color:#308080; '>=</span><span style='color:#800000; '>"</span><span style='color:#1060b6; '>demoPushVideo1</span><span style='color:#800000; '>"</span><span style='color:#308080; '>></span>Push <span style='color:#008c00; '>1</span><span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>button<span style='color:#308080; '>></span>
-<span style='color:#308080; '>&lt;</span>button id<span style='color:#308080; '>=</span><span style='color:#800000; '>"</span><span style='color:#1060b6; '>demoPushVideo2</span><span style='color:#800000; '>"</span><span style='color:#308080; '>></span>Push <span style='color:#008c00; '>2</span><span style='color:#308080; '>&lt;</span><span style='color:#308080; '>/</span>button<span style='color:#308080; '>></span>
+<pre class="lang:js decode:true " >
+&lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; a &lt;i&gt;Constellation&lt;/i&gt; &lt;/p&gt;
+</pre> 
+
+Il faut maintenant lier cette ligne à Constellation. Nous modifions donc la partie javascript incluse dans le head de notre html.
+
+<pre class="lang:js decode:true " >
+var = constellation = $.signalR.createConstellationConsumer(
+    "&lt;URI du serveur constellation&gt;", "&lt;clé d'accès au serveur Constellation&gt;", "&lt;Friendly name&gt;");	// à remplacer par les infos relatives à votre serveur Constellation
+
+constellation.connection.stateChanged(function (change) {
+    if (change.newState === $.signalR.connectionState.connected) {
+        $("#state").text("Connecte");
+    }
+    else {
+        $("#state").text("Non connecte");
+    }
+});
 </pre>
 
-Nous lions ces 2 boutons dans notre javascript.
+
+Nous allons maintenant ajouter 2 boutons à notre page : 
+
+<pre class="lang:js decode:true " >
+&lt;button id="demoPushVideo1"&gt;Push 1&lt;/button&gt;
+&lt;button id="demoPushVideo2"&gt;Push 2&lt;/button&gt;
+</pre> 
+
+Nous lions ces 2 boutons dans notre javascript : 
+
+<pre class="lang:js decode:true " >
+	$("#demoPushVideo1").click(function () {
+        console.log('video1');
+        constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] }, 'CallVideo', 1);
+    });
+    $("#demoPushVideo2").click(function () {
+        console.log('video1');
+        constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] }, 'CallVideo', 2);
+    });
+</pre> 
 
 
 
