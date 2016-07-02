@@ -24,7 +24,7 @@ Ces scripts python sont également disponibles sur notre github.
 #### Le package
 Nous avons réalisé notre package en python. Il contient plusieurs message callbacks qui utilisent nos scripts python. Nous pouvons également ajouter des state object à notre package.
 
-La 1ère chose à faire eest d'importer les bibliothèque dont nous aurons besoin, à savoir Constellation et les scripts que nous avons créés.
+La 1ère chose à faire est d'importer les bibliothèques dont nous aurons besoin, à savoir Constellation et les scripts que nous avons créés.
 
 <pre class="lang:python decode:true " >
 import Constellation
@@ -38,7 +38,7 @@ import os
 
 Nous utilisons des message callbacks pour utiliser interagir avec la projection du e-Holographer.
 
-Nous créons un 1ère message callback qui sera appelé lorsque nous connecterons notre application à Constellation. Il s'agit simplement de générer un log dans la console de notre serveur.
+Nous créons un 1er message callback qui sera appelé lorsque nous connecterons notre application à Constellation. Il s'agit simplement de générer un log dans la console de notre serveur.
   
 <pre class="lang:python decode:true " >
 #Connexion démarrée
