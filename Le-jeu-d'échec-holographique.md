@@ -1,6 +1,6 @@
 ## Le jeu d'échec holographique
 
-Pour mettre en avant les possibilités offertes par le e-Holographer, nous avons développé un jeu d'échec holographique. Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion des objets, [_Constellation_](http://www.myconstellation.io/). Le jeu relie un(e) smartphone/tablette, le e-Holographer et le serveur constellation.
+Pour mettre en avant les possibilités offertes par le e-Holographer, nous avons développé un jeu d'échec holographique. Il s’agit d’un jeu d’échec connecté à la plateforme d’interconnexion des objets, [Constellation](http://www.myconstellation.io/). Le jeu relie un(e) smartphone/tablette, le e-Holographer et le serveur constellation.
 
 Vous savez maintenant contrôler l'affichage du e-Holographer. Pour réaliser notre jeu d'échec Holographique ce n'est pas beaucoup plus compliqué puisque cela repose sur de l'affichage d'image.
 
