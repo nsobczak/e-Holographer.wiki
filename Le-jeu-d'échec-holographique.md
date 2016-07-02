@@ -6,7 +6,55 @@ Vous savez maintenant contrôler l'affichage du e-Holographer. Pour réaliser no
 
 L'idée du jeu d'échec Holographique est d'afficher un plateau holographique en 3D représentant l'état du jeu à partir d'un jeu disponible sur smartphone/tablette. Afin d'apporter un intérêt supplémentaire à notre plateau holographique nous souhaitons afficher des animations de combat lorsqu'une pièce est prise par une autre.
 
-### 1. L'application de contrôle (jeu d'échec 2D)
+### 1. Le jeu d'échec 3D
+Pour réaliser notre plateau d'échec holographique en 3D nous choisissons d'utiliser un modèle 3D open source créé avec le logiciel Blender. Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html). Vous pouvez constater qu'il s'agit en réalité d'un jeu indépendant. Encore une fois nous n'allons pas avoir besoin de toutes ses fonctionnalités. Nous ne prenons que le modèle 3D.
+Il nous faut pouvoir afficher des images du plateau mis à jour selon 4 points de vue différents. Nous avons donc créé 2 caméras supplémentaires. Afin de pouvoir afficher toutes les configurations imaginables, nous prenons des rendus de chaque pièce, sur chaque case, avec chaque caméra. Nous utiliserons ensuite des scripts python pour reconstituer le plateau en cours de jeu à partir de ces images unitaires.
+Ce travail étant très fastidieux, vous pouvez retrouver toutes ces images sur notre github.
+
+#### Les scripts python
+
+A chaque instant, le e-Holographer projette l’état du plateau de jeu. Pour réaliser cela, notre package doit fusionner les images unitaires des différentes pièces. Il réalise cette action sous 4 angles différents (vues de face, de côtés et de dos). Il réunit ensuite ces 4 images sur une seule plus grande de façon à ce que l’écran puisse projeter les 4 angles de l’image. Nous créons donc un script python qui s'occupe de faire tout cela.
+
+Nous créons également un script python permettant de lancer des vidéos avec le logiciel vlc en plein écran. 
+
+Ces scripts python sont également disponibles sur notre github.
+
+![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Images/JeuDechec.jpg)
+
+#### Le package
+Nous avons réalisé notre package en python. Il contient plusieurs message callbacks qui utilisent nos scripts python. Nous pouvons également ajouter des state object à notre package.
+
+La 1ère chose à faire eest d'importer les bibliothèque dont nous aurons besoin, à savoir Constellation et les scripts que nous avons créés.
+
+<pre class="lang:python decode:true " >
+import Constellation
+import ScriptRpi
+import FusionImagesCreationPlateau
+</pre> 
+
+
+##### Les message callbacks
+
+Le message callback principal est celui de la mise à jour du plateau. Lorsqu'un mouvement est exécuté dans l'application Androïd, le message est envoyé au e-Holographer qui met alors à jour son plateau holographique en 3D. Il prend en paramètre les numéros correspondant aux cases de départ et d'arrivée de la dernière pièce jouée (0 et 0 pour initialiser le plateau la 1ère fois). Il suffit donc d'utiliser la fonction sendmessage() dans le fichier javascript de notre application 2D pour mettre à jour la position des pièces sur notre plateau holographique.
+
+Par la suite nous souhaiterions déclencher des animations de combats lorsqu'un mouvement engendre la prise d’une pièce adverse. Cependant nous n'avons pas encore intégré cette fonctionnalité. Il s'agirait simplement d'un message callback qui lirait une vidéo.
+
+##### Les state object
+
+Nous avons créé un state object qui affiche l'état de la connexion lorsque la package est déployé sur une sentinelle et qu'il est connecté à _Constellation_.
+
+Nous aimerions créer des _state object_ permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
+
+Idées de _state object_ possibles :
+-	Nombre de pièces perdues pendant la partie
+-	Type des pièces perdues
+-	Nombre de pièces abattues/tuées
+-	Types des pièces abattues/tuées
+-	Durée moyenne pour réaliser un coup
+-	Pièce la plus souvent déplacée
+
+
+### 2. L'application de contrôle (jeu d'échec 2D)
 Pour réaliser notre application de contrôle nous souhaitons utiliser un jeu d'échec 2D pour smartphone/tablette. Pour cela nous choisissons d'utiliser une application web open source disponible [ici](http://htmlchess.sourceforge.net/demo/example.html). Cette application est très complète et nous n'aurons pas besoin de toutes ses fonctionnalités.
 Nous voulons qu'à chaque déplacement de pièce les informations de mise à jour soient envoyées à notre package par l'intermédiaire de message callback. 
 
@@ -24,7 +72,7 @@ function initChess() {
 
 #### Le javascript : chess.js
 
-La première chose que nous faisons dans le javascript est d'ajouter la fonction setConnectionToConstellation() dont nous avons parlée.
+La première chose que nous faisons dans le javascript est d'ajouter la fonction setConnectionToConstellation() dont nous avons parlée. Nous l'ajoutons à la fin de notre variable chess, dans le return.
 
 <pre class="lang:js decode:true " >
 return {
@@ -48,43 +96,6 @@ Le logo de notre application :
 
 Vous pouvez retrouvez notre application complète dans la partie "code" de notre github
 
-### 2. Le jeu d'échec 3D
-Pour réaliser notre plateau d'échec holographique en 3D nous choisissons d'utiliser un modèle 3D open source créé avec le logiciel Blender. Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html). Vous pouvez constater qu'il s'agit en réalité d'un jeu indépendant. Encore une fois nous n'allons pas avoir besoin de toutes ses fonctionnalités. Nous ne prenons que le modèle 3D.
-Il nous faut pouvoir afficher des images du plateau mis à jour selon 4 points de vue différents. Nous avons donc créé 2 caméras supplémentaires. Afin de pouvoir afficher toutes les configurations imaginables, nous prenons des rendus de chaque pièce, sur chaque case, avec chaque caméra. Nous utiliserons ensuite des scripts python pour reconstituer le plateau en cours de jeu à partir de ces images unitaires.
-Ce travail étant très fastidieux, vous pouvez retrouver toutes ces images sur notre github.
-
-#### Les scripts python
-
-A chaque instant, le e-Holographer projette l’état du plateau de jeu. Pour réaliser cela, notre package doit fusionner les images unitaires des différentes pièces. Il réalise cette action sous 4 angles différents (vues de face, de côtés et de dos). Il réunit ensuite ces 4 images sur une seule plus grande de façon à ce que l’écran puisse projeter les 4 angles de l’image. Nous créons donc un script python qui s'occupe de faire tout cela.
-
-Nous créons également un script python permettant de lancer des vidéos avec le logiciel vlc en plein écran. 
-
-Ces scripts python sont également disponibles sur notre guthub.
-
-![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Images/JeuDechec.jpg)
-
-#### Le package
-Nous avons réalisé notre package en python. Il contient plusieurs message callbacks qui utilisent nos scripts python. Nous pouvons également ajouter des state object à notre package.
-
-##### Les message callbacks
-
-Le message callback principal est celui de la mise à jour du plateau. Lorsqu'un mouvement est exécuté dans l'application Androïd, le message est envoyé au e-Holographer qui met alors à jour son plateau holographique en 3D. Il prend en paramètre les numéros correspondant aux cases de départ et d'arrivée de la dernière pièce jouée (0 et 0 pour initialiser le plateau la 1ère fois). Il suffit donc d'utiliser la fonction sendmessage() dans le fichier javascript de notre application 2D pour mettre à jour la position des pièces sur notre plateau holographique.
-
-Par la suite nous souhaiterions déclencher des animations de combats lorsqu'un mouvement engendre la prise d’une pièce adverse. Cependant nous n'avons pas encore intégré cette fonctionnalité. Il s'agirait simplement d'un message callback qui lirait une vidéo.
-
-##### Les state object
-
-Nous avons créé un state object qui affiche l'état de la connexion lorsque la package est déployé sur une sentinelle et qu'il est connecté à _Constellation_.
-
-Nous aimerions créer des _state object_ permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
-
-Idées de _state object_ possibles :
--	Nombre de pièces perdues pendant la partie
--	Type des pièces perdues
--	Nombre de pièces abattues/tuées
--	Types des pièces abattues/tuées
--	Durée moyenne pour réaliser un coup
--	Pièce la plus souvent déplacée
 
 ### Conclusion
 
