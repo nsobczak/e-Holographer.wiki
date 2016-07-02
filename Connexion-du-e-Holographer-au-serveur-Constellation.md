@@ -9,6 +9,14 @@ Typiquement, pour afficher de simples images, un raspberry suffit. Pour interagi
 
 Dans les 2 cas, il suffit de brancher l'écran avec un câble VGA ou HDMI suivant le moniteur choisi.
 
+### Pour un Raspberry
+
+Les étapes pour connecter un rapsberry à Constellation :
+- Installation de raspbian sur un raspberry 3
+- Installation de mono 3.10 ou 3.12
+- Installation d'une sentinelle constellation sur le raspberry
+- Connexion de la sentinelle au serveur de constellation
+
 
 
 ## Interagir avec le e-Holographer
@@ -31,11 +39,4 @@ Il est très facilement possible de réaliser des applications pour smartphone/t
 
 Il suffit donc de créer une page web html, d'y ajouter des boutons permettant par exemple d'afficher des images ou de lancer des vidéos. Il faut ensuite ajouter une action au moment où l'on appuie sur le bouton. Pour réaliser cela, il faut créer une page javascript, lier les boutons, ajouter l'envoi d'un message Callback à l'appui d'un bouton. Il est très facile d'envoyer un message en javascript grâce à la fonction "sendmessage()" de la solution Constellation. Pour plus de détail vous pouvez suivre le tutoriel "Votre 1ère application pour e-Holographer".
 
-
-***
-Les étapes pour connecter un rapsberry à Constellation :
-- Installation de raspbian sur un raspberry 3
-- Installation de mono 3.10 ou 3.12
-- Installation d'une sentinelle constellation sur le raspberry
-- Connexion de la sentinelle au serveur de constellation
 
