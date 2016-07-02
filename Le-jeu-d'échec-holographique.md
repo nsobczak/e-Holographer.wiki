@@ -60,28 +60,30 @@ def MAJPlateau(caseDeDepart, caseDarrivee):
 
     Constellation.WriteInfo( "MAJ du plateau lancee | [case de depart = " + str(caseDeDepart) + " | case d'arrivee = " + str(caseDarrivee) + "]" )
 
-    if (caseDeDepart == 0 and caseDarrivee == 0):
+    global listeDesPieces 
+
+    if ((caseDeDepart == 0) and (caseDarrivee == 0)):
         #Creation du plateau de départ quand on est en cours de jeu
         Constellation.WriteInfo( "Initialisation du plateau" )
-        MAJPlateau(0, 0)
+        listeDesPieces = FICP.creePlateauHolographique(nomImage, [], 0, 0)
         
         #Fermeture d'une eventuelle image
         os.system( "kill " + str(IdProcI) )
 
         #Affichage de l'image
-        IdProcI = showImage(cheminScriptImage)
+        IdProcI = SR.showImage(cheminScriptImage)
 
         Constellation.WriteInfo("Génération du plateau terminée")
 
     else:
         #Mise A Jour (MAJ) de la position des pieces sur le plateau
-        MAJPlateau(caseDeDepart, caseDarrivee)
+        listeDesPieces = FICP.creePlateauHolographique(nomImage, listeDesPieces, caseDeDepart, caseDarrivee)
 
         #Fermeture d'une eventuelle image
         os.system( "kill " + str(IdProcI) )
 
         #Affichage de l'image
-        IdProcI = showImage(cheminScriptImage)
+        IdProcI = SR.showImage(cheminScriptImage)
         
         Constellation.WriteInfo("Maj plateau terminée")
 </pre>
