@@ -25,7 +25,7 @@ On va simplement choisir de lancer une vidéo ou une autre.
 
 ### L'application de contrôle
 
-Notre application de contrôle est une simple application web. Nous la transformerons ensuite en une application pour smartphone/tablette avec [_Cordova_](https://cordova.apache.org/)
+Notre application de contrôle est une simple application web. Nous la transformerons ensuite en une application pour smartphone/tablette avec [_Cordova_](https://cordova.apache.org/).
 
 #### L'application web
 
