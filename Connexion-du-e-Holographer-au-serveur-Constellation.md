@@ -29,7 +29,7 @@ Si l'on utilise un rapsberry, il est nécessaire de créer le package en python.
 
 Il est très facilement possible de réaliser des applications pour smartphone/tablette en utilisant Cordova. Cordova nous permet, en effet, de transformer une simple application web en application Androïd, Ios, Blackberry OS, ...
 
-Il suffit donc de créer une page web html, d'y ajouter des boutons permettant par exemple d'afficher des images ou de lancer des vidéos. Il faut ensuite ajouter une action au moment où l'on appuie sur le bouton. Pour réaliser cela, il faut créer une page javascript, lier les boutons, ajouter l'envoi d'un message Callback à l'appui d'un bouton. Il est très facile d'envoyer un message en javascript grâce à la fonction "sendmessage()" de la solution Constellation.
+Il suffit donc de créer une page web html, d'y ajouter des boutons permettant par exemple d'afficher des images ou de lancer des vidéos. Il faut ensuite ajouter une action au moment où l'on appuie sur le bouton. Pour réaliser cela, il faut créer une page javascript, lier les boutons, ajouter l'envoi d'un message Callback à l'appui d'un bouton. Il est très facile d'envoyer un message en javascript grâce à la fonction "sendmessage()" de la solution Constellation. Pour plus de détail vous pouvez suivre le tutoriel "Votre 1ère application pour e-Holographer".
 
 
 ***
