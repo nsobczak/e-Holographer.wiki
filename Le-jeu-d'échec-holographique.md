@@ -169,6 +169,14 @@ return {
     help: ...
 </pre>
 
+Ensuite il nous faut utiliser le message callback de mise à jour du plateau lorsqu'une pièce est déplacée.
+
+"code à insérer ici"
+
+Enfin, quand la partie est fini, nous utilisons le message callback de fin de partie.
+
+"code à insérer ici"
+
 #### L'application pour smartphone/tablette
 
 Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir jouer à notre jeu depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [_Cordova_](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
