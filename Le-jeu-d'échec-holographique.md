@@ -60,7 +60,7 @@ Nous créons également un script python permettant de lancer des vidéos avec l
 
 Ces scripts python sont également disponibles sur notre guthub.
 
-![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Photos/JeuDechec.jpg)
+![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Images/JeuDechec.jpg)
 
 #### Le package
 Nous avons réalisé notre package en python. Il contient plusieurs message callbacks qui utilisent nos scripts python. Nous pouvons également ajouter des state object à notre package.
