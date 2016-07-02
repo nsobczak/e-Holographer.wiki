@@ -23,6 +23,7 @@ Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accuei
 
 ![L'armature du e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Armature%20e-Holographer.png)
 
+
 ###  La pyramide
 
 Notre pyramide est en plexiglas. Elle est composée de 4 triangles isocèles (Base : 30cm / Hauteur : 22,5cm) avec une base carrée (30x30 cm). Ainsi elle réfléchit les images générées par l’écran.
@@ -30,4 +31,12 @@ Notre pyramide est en plexiglas. Elle est composée de 4 triangles isocèles (Ba
 Pour améliorer la pyramide, on pourrait couper le sommet de la pyramide en hauteur (plan parallèle à la base). Cela permettrait de rapprocher l'écran du centre de la pyramide et ainsi d'obtenir un meilleur rendu.
 
 ![La pyramide à hologrammes](https://github.com/nsobczak/e-Holographer/blob/master/Images/Pyramide.png)
+
+
+###  Le résultat final
+
+Une fois les différentes parties créées, il ne reste plus qu'à les réunir. Nous plaçons la pyramide dans l'armature : 
+![e-Holographer_sans_ecran](https://github.com/nsobczak/e-Holographer/blob/master/Images/e-Holographer.png) 
+Il n'en reste ensuite plus qu'à placer l'écran par dessus.
+
 
