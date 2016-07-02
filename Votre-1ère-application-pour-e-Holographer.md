@@ -57,14 +57,14 @@ constellation.connection.stateChanged(function (change) {
 </pre>
 
 
-Nous allons maintenant ajouter 2 boutons à notre page : 
+Nous allons maintenant ajouter à notre page 2 boutons permettant de lancer des vidéos : 
 
 <pre class="lang:js decode:true " >
 &lt;button id="demoPushVideo1"&gt;Push 1&lt;/button&gt;
 &lt;button id="demoPushVideo2"&gt;Push 2&lt;/button&gt;
 </pre> 
 
-Nous lions ces 2 boutons dans notre javascript : 
+Nous lions ces 2 boutons dans notre javascript. Il s'agit simplement d'appeler le message callback de notre package : 
 
 <pre class="lang:js decode:true " >
 	$("#demoPushVideo1").click(function () {
