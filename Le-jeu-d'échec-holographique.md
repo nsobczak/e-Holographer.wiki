@@ -6,7 +6,7 @@ Vous savez maintenant contrôler l'affichage du e-Holographer. Pour réaliser no
 
 L'idée du jeu d'échec Holographique est d'afficher un plateau holographique en 3D représentant l'état du jeu à partir d'un jeu disponible sur smartphone/tablette. Afin d'apporter un intérêt supplémentaire à notre plateau holographique nous souhaitons afficher des animations de combat lorsqu'une pièce est prise par une autre.
 
-### L'application de contrôle (jeu d'échec 2D)
+### 1. L'application de contrôle (jeu d'échec 2D)
 Pour réaliser notre application de contrôle nous souhaitons utiliser un jeu d'échec 2D pour smartphone/tablette. Pour cela nous choisissons d'utiliser une application web open source disponible [ici](http://htmlchess.sourceforge.net/demo/example.html). Cette application est très complète et nous n'aurons pas besoin de toutes ses fonctionnalités.
 Nous voulons qu'à chaque déplacement de pièce les informations de mise à jour soient envoyées à notre package par l'intermédiaire de message callback. 
 
@@ -80,7 +80,7 @@ Le logo de notre application :
 ![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Le%20jeu%20d'%C3%A9chec%20holographique/Application%20de%20contr%C3%B4le%20-%20Echec%202D/e-Holographer%20-%20ChessGame%20icon.png)
 
 
-### Le jeu d'échec 3D
+### 2. Le jeu d'échec 3D
 Pour réaliser notre plateau d'échec holographique en 3D nous choisissons d'utiliser un modèle 3D open source créé avec le logiciel Blender. Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html). Vous pouvez constater qu'il s'agit en réalité d'un jeu indépendant. Encore une fois nous n'allons pas avoir besoin de toutes ses fonctionnalités. Nous ne prenons que le modèle 3D.
 Il nous faut pouvoir afficher des images du plateau mis à jour selon 4 points de vue différents. Nous avons donc créé 2 caméras supplémentaires. Afin de pouvoir afficher toutes les configurations imaginables, nous prenons des rendus de chaque pièce, sur chaque case, avec chaque caméra. Nous utiliserons ensuite des scripts python pour reconstituer le plateau en cours de jeu à partir de ces images unitaires.
 Ce travail étant très fastidieux, vous pouvez retrouver toutes ces images sur notre github.
@@ -117,3 +117,7 @@ Idées de _state object_ possibles :
 -	Types des pièces abattues/tuées
 -	Durée moyenne pour réaliser un coup
 -	Pièce la plus souvent déplacée
+
+### Conclusion
+
+Vous savez maintenant réaliser un jeu d'échec holographique. 
