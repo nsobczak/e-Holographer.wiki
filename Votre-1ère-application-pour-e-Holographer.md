@@ -78,7 +78,7 @@ $("#demoPushVideo2").click(function () {
 </pre> 
 
 
-Nous obtenons alors : 
+Nous obtenons alors le résultat suivant : 
 
 ![Ma 1ère application pour e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Ma%201%C3%A8re%20application%20pour%20e-Holographer.PNG)
 
