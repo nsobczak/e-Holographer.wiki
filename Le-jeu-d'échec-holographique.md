@@ -57,10 +57,14 @@ Le message callback principal est celui de la mise à jour du plateau. Lorsqu'un
 @Constellation.MessageCallback()
 def MAJPlateau(caseDeDepart, caseDarrivee):
     "Bouton qui génère le plateau suivant à partir de 2 integer - mettre 0, 0 pour générer le plateau initial"
-
+    
+    global IdProcI
+    
     Constellation.WriteInfo( "MAJ du plateau lancee | [case de depart = " + str(caseDeDepart) + " | case d'arrivee = " + str(caseDarrivee) + "]" )
 
     global listeDesPieces 
+    global cheminIdImage
+        global cheminScriptImage
 
     if ((caseDeDepart == 0) and (caseDarrivee == 0)):
         #Creation du plateau de départ quand on est en cours de jeu
@@ -68,7 +72,8 @@ def MAJPlateau(caseDeDepart, caseDarrivee):
         listeDesPieces = FICP.creePlateauHolographique(nomImage, [], 0, 0)
         
         #Fermeture d'une eventuelle image
-        os.system( "kill " + str(IdProcI) )
+        if (IdProcI): 
+            os.system( "kill " + str(IdProcI) )
 
         #Affichage de l'image
         IdProcI = SR.showImage(cheminScriptImage)
@@ -80,7 +85,8 @@ def MAJPlateau(caseDeDepart, caseDarrivee):
         listeDesPieces = FICP.creePlateauHolographique(nomImage, listeDesPieces, caseDeDepart, caseDarrivee)
 
         #Fermeture d'une eventuelle image
-        os.system( "kill " + str(IdProcI) )
+        if (IdProcI):
+            os.system( "kill " + str(IdProcI) )
 
         #Affichage de l'image
         IdProcI = SR.showImage(cheminScriptImage)
