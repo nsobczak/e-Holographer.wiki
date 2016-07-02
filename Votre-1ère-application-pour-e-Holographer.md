@@ -25,43 +25,43 @@ On va simplement choisir de lancer une vidéo ou une autre.
 
 ### L'application de contrôle
 
-Notre application de contrôle est une simple page application web. Nous créons d'abord une page html avec un titre. Afin de connecter notre application à Constellation, ous incluons les scripts de Constellation dans notre code :
+Notre application de contrôle est une simple page application web. Nous créons d'abord une page html avec un titre. Afin de connecter notre application à Constellation, nous incluons les scripts de Constellation dans notre code :
 
 <pre class="lang:js decode:true " >
-&lt;script type="text/javascript" src="scripts/jquery-2.1.3.min.js"&gt;&lt;/script&gt;
-&lt;script type="text/javascript" src="scripts/jquery.signalR-2.2.0.min.js"&gt;&lt;/script&gt;
-&lt;script type="text/javascript" src="scripts/Constellation-1.8.0.js"&gt;&lt;/script&gt;
+	&lt;script type="text/javascript" src="scripts/jquery-2.1.3.min.js"&gt;&lt;/script&gt;
+	&lt;script type="text/javascript" src="scripts/jquery.signalR-2.2.0.min.js"&gt;&lt;/script&gt;
+	&lt;script type="text/javascript" src="scripts/Constellation-1.8.0.js"&gt;&lt;/script&gt;
 </pre> 
 
 
 Nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. Nous l'ajoutons juste après le titre.
 
 <pre class="lang:js decode:true " >
-&lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; a &lt;i&gt;Constellation&lt;/i&gt; &lt;/p&gt;
+	&lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; a &lt;i&gt;Constellation&lt;/i&gt; &lt;/p&gt;
 </pre> 
 
 Il faut maintenant lier cette ligne à Constellation. Nous modifions donc la partie javascript incluse dans le head de notre html.
 
 <pre class="lang:js decode:true " >
-var = constellation = $.signalR.createConstellationConsumer(
-    "&lt;URI du serveur constellation&gt;", "&lt;clé d'accès au serveur Constellation&gt;", "&lt;Friendly name&gt;");	// à remplacer par les infos relatives à votre serveur Constellation
+	var = constellation = $.signalR.createConstellationConsumer(
+	    "&lt;URI du serveur constellation&gt;", "&lt;clé d'accès au serveur Constellation&gt;", "&lt;Friendly name&gt;");	// à remplacer par les infos relatives à votre serveur Constellation
 
-constellation.connection.stateChanged(function (change) {
-    if (change.newState === $.signalR.connectionState.connected) {
-        $("#state").text("Connecte");
-    }
-    else {
-        $("#state").text("Non connecte");
-    }
-});
+	constellation.connection.stateChanged(function (change) {
+	    if (change.newState === $.signalR.connectionState.connected) {
+	        $("#state").text("Connecte");
+	    }
+	    else {
+	        $("#state").text("Non connecte");
+	    }
+	});
 </pre>
 
 
 Nous allons maintenant ajouter à notre page 2 boutons permettant de lancer des vidéos : 
 
 <pre class="lang:js decode:true " >
-&lt;button id="demoPushVideo1"&gt;Push 1&lt;/button&gt;
-&lt;button id="demoPushVideo2"&gt;Push 2&lt;/button&gt;
+	&lt;button id="demoPushVideo1" style="background-color: aquamarine"&gt;Vidéo 1&lt;/button&gt;
+    &lt;button id="demoPushVideo2" style="background-color: aquamarine"&gt;Vidéo 2&lt;/button&gt;
 </pre> 
 
 Nous lions ces 2 boutons dans notre javascript. Il s'agit simplement d'appeler le message callback de notre package : 
@@ -76,6 +76,9 @@ Nous lions ces 2 boutons dans notre javascript. Il s'agit simplement d'appeler l
         constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] }, 'CallVideo', 2);
     });
 </pre> 
+
+
+Nous obtenons alors : "image"
 
 
 
