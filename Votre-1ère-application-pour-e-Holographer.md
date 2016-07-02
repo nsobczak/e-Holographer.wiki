@@ -42,7 +42,7 @@ Nous ajoutons une ligne pour indiquer l'état de la connexion à Constellation. 
 
 <pre class="lang:js decode:true " >
 &lt;p&gt; &lt;b&gt;Etat :&lt;/b&gt; &lt;span id="state"&gt;Non connecte&lt;/span&gt; a &lt;i&gt;Constellation&lt;/i&gt; &lt;/p&gt;
-</pre> 
+</pre>
 
 Il faut maintenant lier cette ligne à Constellation. Nous créons donc une partie javascript que nous plaçons dans le body de notre page.
 
@@ -72,7 +72,7 @@ Il faut maintenant lier cette ligne à Constellation. Nous créons donc une part
     constellation.connection.start();
 
 &lt;/script&gt;
-</pre> 
+</pre>
 
 
 Ce code permet de se connecter à constellation et de lier notre ligne qui nous informe sur l'état de la connexion.
@@ -82,7 +82,7 @@ Nous allons maintenant ajouter à notre page 2 boutons permettant de lancer des 
 <pre class="lang:js decode:true " >
 &lt;button id="demoPushVideo1" style="background-color: aquamarine"&gt;Vidéo 1&lt;/button&gt;
 &lt;button id="demoPushVideo2" style="background-color: aquamarine"&gt;Vidéo 2&lt;/button&gt;
-</pre> 
+</pre>
 
 Nous lions ces 2 boutons dans notre javascript. Il s'agit simplement d'appeler le message callback de notre package : 
 
@@ -95,13 +95,14 @@ $("#demoPushVideo2").click(function () {
     console.log('video1');
     constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] }, 'CallVideo', 2);
 });
-</pre> 
+</pre>
 
 
 Nous obtenons alors le résultat suivant : 
 
 ![Ma 1ère application pour e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Ma%201%C3%A8re%20application%20pour%20e-Holographer.PNG)
 
+Vous pouvez retrouvez notre application dans la partie "code" de notre github
 
 #### L'application pour Smartphone/Tablette
 

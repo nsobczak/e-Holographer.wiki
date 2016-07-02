@@ -10,7 +10,7 @@ L'idée du jeu d'échec Holographique est d'afficher un plateau holographique en
 Pour réaliser notre application de contrôle nous souhaitons utiliser un jeu d'échec 2D pour smartphone/tablette. Pour cela nous choisissons d'utiliser une application web open source disponible [ici](http://htmlchess.sourceforge.net/demo/example.html). Cette application est très complète et nous n'aurons pas besoin de toutes ses fonctionnalités.
 Nous voulons qu'à chaque déplacement de pièce les informations de mise à jour soient envoyées à notre package par l'intermédiaire de message callback. 
 
-#### Le html
+#### Le html : index.html
 Afin de connecter notre application à Constellation, nous réalisons ce que nous avons déjà fait pour notre 1ère application, à savoir ajouter les bibliothèques et lancer la connexion à constellation. La différence est qu'ici le javascript se situe dans le head de notre html. De plus, nous ne démarrons pas la connexion à constellation à la fin de ce javascript.
 
 Pour lancer la connexion, nous définirons une fonction setConnectionToConstellation() dans notre javascript. Nous appellerons cette fonction dans la fonction initChess() de la partie javascript du head de notre html :
@@ -20,8 +20,7 @@ function initChess() {
     chess.setConnectionToConstellation(constellation);   //démarre la connexion à constellation
     chess.useAI(document.chessCtrl1.useAI.checked);
 }
-</pre> 
-
+</pre>
 
 #### Le javascript : chess.js
 
@@ -35,8 +34,7 @@ return {
         serveurConstellation.connection.start();        
     },
     help: ...
-</pre> 
-
+</pre>
 
 #### L'application pour smartphone/tablette
 
@@ -46,6 +44,7 @@ Le logo de notre application :
 
 ![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Le%20jeu%20d'%C3%A9chec%20holographique/Application%20de%20contr%C3%B4le%20-%20Echec%202D/e-Holographer%20-%20ChessGame%20icon.png)
 
+Vous pouvez retrouvez notre application complète dans la partie "code" de notre github
 
 ### 2. Le jeu d'échec 3D
 Pour réaliser notre plateau d'échec holographique en 3D nous choisissons d'utiliser un modèle 3D open source créé avec le logiciel Blender. Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html). Vous pouvez constater qu'il s'agit en réalité d'un jeu indépendant. Encore une fois nous n'allons pas avoir besoin de toutes ses fonctionnalités. Nous ne prenons que le modèle 3D.
