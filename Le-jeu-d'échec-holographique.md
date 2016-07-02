@@ -40,6 +40,8 @@ return {
 
 Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir jouer à notre jeu depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [_Cordova_](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
 
+Comme pour la création de notre 1ère application, il faut inclure le fichier html dans l'html de Cordova. Cependant, cette fois-ci nous avons un javascript indépendant. Il faut l'inclure dans le index.js de Cordova. Pour cela, la fonction onDeviceReady() va nous aider...
+
 Le logo de notre application :
 
 ![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Le%20jeu%20d'%C3%A9chec%20holographique/Application%20de%20contr%C3%B4le%20-%20Echec%202D/e-Holographer%20-%20ChessGame%20icon.png)
