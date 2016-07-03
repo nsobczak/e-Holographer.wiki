@@ -21,7 +21,7 @@ Un message callback prenant en paramètre un entier correspondant au numéro de 
 
 On va simplement choisir de lancer une vidéo ou une autre.
 
-Pour lire nos vidéos nous utilisons des commandes bat sous Windows (commandes bash sous Linux). Nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/) pour lire nos vidéos.
+Pour lire nos vidéos nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/). Il est aussi possible d'utiliser Windows Média Player.
 
 
 ### L'application de contrôle
