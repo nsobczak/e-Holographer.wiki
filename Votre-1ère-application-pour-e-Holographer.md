@@ -21,7 +21,7 @@ Un message callback prenant en paramètre un entier correspondant au numéro de 
 
 On va simplement choisir de lancer une vidéo ou une autre.
 
-Pour lire nos vidéos nous utilisons des commandes bat sous windows (commandes bash sous linux).
+Pour lire nos vidéos nous utilisons des commandes bat sous windows (commandes bash sous linux). Nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/) pour lire nos vidéos.
 
 
 ### L'application de contrôle
@@ -109,14 +109,13 @@ Nous devons inclure notre html dans celui généré par Cordova. Nous pouvons é
 ![Logo application vidéo](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Application%20de%20lancement%20d'un%20hologramme/e-Holographer%20-%20Video%20icon.png)
 
 
-Il ne nous reste alors plus qu'à démarrer notre serveur, lancer notre application, appuyer sur un bouton et la magie opère !
+Nous compilons et installons notre application. Il ne nous reste alors plus qu'à démarrer notre serveur, lancer notre application, appuyer sur un bouton et la magie opère !
 ![Hologramme méduse](https://github.com/nsobczak/e-Holographer/blob/master/Images/La%20m%C3%A9duse%20hologramme.PNG)
 
 
 ### Et pour les images alors ?
 
-Pour afficher des images le principe est exactement le même que pour les vidéos.
-
+Pour afficher des images le principe est exactement le même que pour les vidéos. A la place d'utiliser le logiciel vlc, nous utilisons un afficheur d'images. Il s'agit d'[Eye of GNOME](https://doc.ubuntu-fr.org/eog) pour linux.
 
 
 ### Conclusion
