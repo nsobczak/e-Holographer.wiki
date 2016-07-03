@@ -31,7 +31,7 @@ import Constellation
 import ScriptRpi
 import FusionImagesCreationPlateau
 import os
-</pre> 
+</pre>
 
 
 ##### Les message callbacks

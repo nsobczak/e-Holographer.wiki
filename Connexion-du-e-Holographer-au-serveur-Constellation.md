@@ -1,4 +1,4 @@
-#	Connecter au serveur Constellation
+#	Connecter le e-Holographer au serveur Constellation
 
 
 ## Le choix de l'ordinateur qui contrôle le e-Holographer
