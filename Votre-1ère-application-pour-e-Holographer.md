@@ -105,7 +105,9 @@ Vous pouvez retrouvez notre application dans la partie "code" de notre github
 
 Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir contrôler le lancement de nos hologrammes depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [Cordova](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
 
-Nous devons inclure notre html dans celui généré par Cordova.
+Nous devons inclure notre html dans celui généré par Cordova. Nous pouvons également remplacer le logo de l'application proposé par défaut par Cordova. Nous avons justement prévu un logo pour cette application :
+![Logo application vidéo](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Application%20de%20lancement%20d'un%20hologramme/e-Holographer%20-%20Video%20icon.png)
+
 
 Il ne nous reste alors plus qu'à démarrer notre serveur, lancer notre application, appuyer sur un bouton et la magie opère !
 ![Hologramme méduse](https://github.com/nsobczak/e-Holographer/blob/master/Images/La%20m%C3%A9duse%20hologramme.PNG)
