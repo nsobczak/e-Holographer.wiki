@@ -258,11 +258,11 @@ Nous créons un logo pour notre application. Il remplacera le logo proposé par 
 
 ![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Le%20jeu%20d'%C3%A9chec%20holographique/Application%20de%20contr%C3%B4le%20-%20Echec%202D/e-Holographer%20-%20ChessGame%20icon.png)
 
-Vous pouvez retrouvez notre application complète dans la partie "code" de notre github
+Vous pouvez retrouver notre application complète dans la partie "code" de notre github
 
 
 ### Le résultat final
 
-Désormais, lorsque nous jouons aux echecs sur notre smartphone, le e-Holographer nous affiche le plateau en hologramme.
+Désormais, lorsque nous jouons aux échecs sur notre smartphone, le e-Holographer nous affiche le plateau en hologramme.
 
 ![Résultat final](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/D%C3%A9mo%20jeu%20d'%C3%A9chec%20holographique.PNG)
