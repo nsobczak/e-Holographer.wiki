@@ -118,6 +118,10 @@ def FinDuJeu():
     Constellation.WriteWarn("Game Over")
 </pre>
 
+Nos message callbacks apparaissent dans notre ConstellationConsole.
+
+![MC](https://github.com/nsobczak/e-Holographer/blob/master/Images/Capture_ConstellationConsole_MC.png)
+
 
 
 ##### Les state object
@@ -130,8 +134,11 @@ def OnStart():
     Constellation.PushStateObject("Holographer", { "Sender": "Holographer" }, "Info", { "Device_Id": "RPi", "Etat du package":"lancé" })
 </pre>
 
-Nous aimerions créer des state object permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
+Notre state object apparait dans notre ConstellationConsole.
 
+![SO](https://github.com/nsobczak/e-Holographer/blob/master/Images/Capture_ConstellationConsole_SO.png)
+
+Nous aimerions créer des state object permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
 Idées d'informations à transmettre dans les state object :
 -	Nombre de pièces perdues pendant la partie
 -	Type des pièces perdues
