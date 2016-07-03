@@ -10,7 +10,7 @@ Il faut tout d'abord sélectionner les vidéos que l'on souhaite diffuser.
 
 On peut facilement trouver des vidéos pour pyramide à hologramme sur internet. Il suffit alors de les ajuster au format de votre écran. 
 
-Il est également possible de créer ses propres vidéos à partir de n'importe quelle vidéo existante. Pour cela on peut par exemple utiliser un logiciel de montage de vidéo capable de superposer 4 pistes vidéo à la fois. Nous avons utilisé la version d'essai de [CyberLink PowerDirector 14 Ultra] (http://fr.cyberlink.com/downloads/trials/powerdirector-ultra/download_fr_FR.html) tournant sous Windows. Il suffit alors de sélectionner notre vidéo, de la copier 4 fois, de la tourner selon le sens voulu et de placer les 4 copies sur la même vidéo. En image cela donne à peu près cela :
+Il est également possible de créer ses propres vidéos à partir de n'importe quelle vidéo existante. Pour cela on peut par exemple utiliser un logiciel de montage de vidéo capable de superposer 4 pistes vidéo à la fois. Nous avons utilisé la version d'essai de [CyberLink PowerDirector 14 Ultra](http://fr.cyberlink.com/downloads/trials/powerdirector-ultra/download_fr_FR.html) tournant sous Windows. Il suffit alors de sélectionner notre vidéo, de la copier 4 fois, de la tourner selon le sens voulu et de placer les 4 copies sur la même vidéo. En image cela donne à peu près cela :
 
 ![ImageAProjeter_Méduse](https://github.com/nsobczak/e-Holographer/blob/master/Images/ImageMeduse.jpg)
 
@@ -102,7 +102,7 @@ Vous pouvez retrouvez notre application dans la partie "code" de notre github
 
 #### L'application pour Smartphone/Tablette
 
-Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir contrôler le lancement de nos hologrammes depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [_Cordova_](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
+Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir contrôler le lancement de nos hologrammes depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [Cordova](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
 
 Nous devons inclure notre html dans celui généré par Cordova.
 
