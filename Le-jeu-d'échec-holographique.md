@@ -4,7 +4,7 @@ Pour mettre en avant les possibilités offertes par le e-Holographer, nous avons
 
 Vous savez maintenant contrôler l'affichage du e-Holographer. Pour réaliser notre jeu d'échec Holographique ce n'est pas beaucoup plus compliqué puisque cela repose sur de l'affichage d'image.
 
-L'idée du jeu d'échec Holographique est d'afficher un plateau holographique en 3D représentant l'état du jeu à partir d'un jeu disponible sur smartphone/tablette. Afin d'apporter un intérêt supplémentaire à notre plateau holographique nous souhaitons afficher des animations de combat lorsqu'une pièce est prise par une autre.
+L'idée du jeu d'échec Holographique est d'afficher un plateau holographique en 3D représentant l'état du jeu à partir d'un jeu disponible sur smartphone/tablette. Afin d'apporter un intérêt supplémentaire à notre plateau holographique nous souhaitons afficher des animations de combat lorsqu'une pièce est prise par une autre. Cependant, nous ne détaillerons ici que l'affichage des images. C'est pourquoi nous choisissons de travailler avec un Raspberry pi 3.
 
 ### 1. Le jeu d'échec 3D
 Pour réaliser notre plateau d'échec holographique en 3D nous choisissons d'utiliser un modèle 3D open source créé avec le logiciel [Blender](https://www.blender.org/). Ce modèle est disponible [ici](http://chessforeva.blogspot.fr/2011/01/blender-game-engine-chess.html). Vous pouvez constater qu'il s'agit en réalité d'un jeu indépendant. Encore une fois nous n'allons pas avoir besoin de toutes ses fonctionnalités. Nous ne prenons que le modèle 3D.
