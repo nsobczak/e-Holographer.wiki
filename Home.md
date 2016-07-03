@@ -17,10 +17,13 @@ L’écran est au format 4/3. Il peut être contrôlé par un [Raspberry pi 3](h
 
 
 ###  L’armature
-L’armature est principalement en bois de hêtre et en contreplaqué. Elle est constituée de 4 pieds fixés en haut et en bas par des entretoises de façon à laisser le sommet vide, sommet destiné à accueillir l’écran. Afin de pouvoir accueillir plusieurs tailles d’écran différentes, des barres sur les diagonales de la base de la pyramide, à poser au sommet ont était prévus. L’armature est munie de caches fixables sur les côtés. Ces caches permettent de diminuer la luminosité ambiante et ainsi de rendre l’hologramme plus visible.
-Elle a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accueillir l'ordinateur et à cacher autant de câbles que possible.
+L’armature est principalement en bois de hêtre et en contreplaqué. Elle est constituée de 4 pieds fixés en haut et en bas par des entretoises de façon à laisser le sommet vide, sommet destiné à accueillir l’écran. L’armature est munie de caches fixables sur les côtés. Ces caches permettent de diminuer la luminosité ambiante et ainsi de rendre l’hologramme plus visible.
 
 ![L'armature du e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Armature%20e-Holographer.png)
+
+L'armature a été conçue avec un tiroir en-dessous. Ce tiroir est destiné à accueillir l'ordinateur et à cacher autant de câbles que possible.
+
+![Le tiroir](https://github.com/nsobczak/e-Holographer/blob/master/Images/Tiroir%20avec%20Rpi.jpg)
 
 
 ###  La pyramide
