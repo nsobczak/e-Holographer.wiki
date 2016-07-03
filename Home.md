@@ -12,7 +12,7 @@ Pour obtenir un rendu 3D avec notre e-Holographer, nous plaçons un écran affic
 
 ###  L’écran
 
-L’écran est au format 4/3. Il peut être contrôlé par un [_raspberry pi 3_](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ou par n'importe quel ordinateur.
+L’écran est au format 4/3. Il peut être contrôlé par un [raspberry pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) ou par n'importe quel ordinateur.
 
 
 
