@@ -21,6 +21,7 @@ Un message callback prenant en paramètre un entier correspondant au numéro de 
 
 On va simplement choisir de lancer une vidéo ou une autre.
 
+Pour lire nos vidéos nous utilisons des commandes bat sous windows (commandes bash sous linux).
 
 
 ### L'application de contrôle
