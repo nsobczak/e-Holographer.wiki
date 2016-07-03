@@ -1,6 +1,6 @@
 ## Votre 1ère application pour e-Holographer
 
-Nous allons créer notre 1ere application pour e-holographer. Il s'agit d'une simple application Androïd avec des boutons permettant de lire des images/vidéos.
+Nous allons créer notre 1ère application pour e-holographer. Il s'agit d'une simple application Androïd avec des boutons permettant de lire des images/vidéos.
 
 Pour notre exemple, nous allons lancer des vidéos. Les vidéos 3D donnent, en effet, une meilleure impression d'hologramme que les images.
 
