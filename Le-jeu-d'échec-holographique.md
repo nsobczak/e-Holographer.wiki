@@ -178,6 +178,10 @@ return {
     help: ...
 </pre>
 
+Avec la connexion à constellation, notre application web ressemble à ça :
+![Application Web](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/CaptureAppliWeb.PNG)
+Les prochaines modifications ne modifieront pas cet affichage.
+
 Ensuite il nous faut utiliser le message callback de mise à jour du plateau lorsqu'une pièce est déplacée. Nous l'ajoutons à la fin de la fonction writeFlatPieces() de notre chess.js. Nous ajoutons également un console log afin de pouvoir connaitre à tout instant les cases envoyées en paramètres de notre message callback.
 
 <pre class="lang:js decode:true " >
@@ -220,8 +224,6 @@ function getInCheckPieces() {
 }
 </pre>
 
-Notre application web ressemble à ça :
-![Application Web](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/CaptureAppliWeb.PNG)
 
 #### L'application pour smartphone/tablette
 
