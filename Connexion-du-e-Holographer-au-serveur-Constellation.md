@@ -17,7 +17,15 @@ Les étapes pour connecter un rapsberry à Constellation :
 - Installation d'une sentinelle constellation sur le raspberry
 - Connexion de la sentinelle au serveur de constellation
 
+Pour créer un package sur notre Raspberry, il va falloir installer python 2.7. 
 
+Pour retrouver le détail de l'installation d'une sentinelle et de pyhton sous linux, rendez-vous sur le site https://developer.myconstellation.io/
+
+### Pour un ordinateur équipé de Windows
+
+Il suffit de lancer le Web Platform Installer et d'installer la sentinelle. Pour créer un package en python il faut également installer python 2.7.
+
+Là encore, il est possible de retrouver le détail de l'installation d'une sentinelle et de pyhton sous windows sur le site https://developer.myconstellation.io/
 
 ## Interagir avec le e-Holographer
 
