@@ -121,4 +121,4 @@ Pour afficher des images le principe est exactement le même que pour les vidéo
 
 ### Conclusion
 
-Il nous est maintenant possible de lire n'importe quelle image ou vidéo. Vous n'avez pas pu assister au dernier concert de votre groupe de rock préféré car toutes les places étaient vendues en 5 minutes suivant l'ouverture de la billetterie ? Qu'à cela ne tienne, pour peu que vous ayez récupérer une vidéo de ce concert vous pouvez maintenant le regarder sous forme d'hologramme comme si vous y étiez !
+Il nous est maintenant possible de lire n'importe quelle image ou vidéo. Vous n'avez pas pu assister au dernier concert de votre groupe de rock préféré car toutes les places étaient vendues en 5 minutes suivant l'ouverture de la billetterie ? Qu'à cela ne tienne, pour peu que vous ayez récupéré une vidéo de ce concert vous pouvez maintenant le regarder sous forme d'hologramme comme si vous y étiez !
