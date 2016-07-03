@@ -169,13 +169,48 @@ return {
     help: ...
 </pre>
 
-Ensuite il nous faut utiliser le message callback de mise à jour du plateau lorsqu'une pièce est déplacée.
+Ensuite il nous faut utiliser le message callback de mise à jour du plateau lorsqu'une pièce est déplacée. Nous l'ajoutons à la fin de la fonction writeFlatPieces() de notre chess.js. Nous ajoutons également un console log afin de pouvoir connaitre à tout instant les cases envoyées en paramètres de notre message callback.
 
-"code à insérer ici"
+<pre class="lang:js decode:true " >
+function writeFlatPieces() {
+    ...
 
-Enfin, quand la partie est fini, nous utilisons le message callback de fin de partie.
+    console.log("lastStart = case de départ :", lastStart, " | lastEnd = case d'arrivée :", lastEnd);
 
-"code à insérer ici"
+    //envoi du message callback
+    constellation.server.sendMessage({ Scope: 'Package', Args: ['HolographerPythonPackage'] }, 'MAJPlateau',
+        [ lastStart, lastEnd ]);
+}
+</pre>
+
+
+Enfin, quand la partie est finie, nous utilisons le message callback de fin de partie. C'est la fonction getInCheckPieces() de notre chess.js qui signale une fin de partie.
+ 
+<pre class="lang:js decode:true " >
+function getInCheckPieces() {
+    ...
+    if (bNoMoreMoves) {
+        if (bCheck) {
+            ...
+            console.log("MAT");
+            constellation.server.sendMessage({
+                Scope: 'Package',
+                Args: ['HolographerPythonPackage']
+            }, 'FinDuJeu', '');
+        } else {
+            ...
+            console.log("PAT");
+            constellation.server.sendMessage({
+                Scope: 'Package',
+                Args: ['HolographerPythonPackage']
+            }, 'FinDuJeu', '');
+        }
+        bGameNotOver = false;
+    } 
+    ...
+}
+</pre>
+
 
 #### L'application pour smartphone/tablette
 
