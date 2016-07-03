@@ -43,7 +43,12 @@ def CallVideo(data):
 
         Constellation.WriteInfo(data)
 </pre>
-Ici nous rentrons directement le chemin de nos vidéos en dur dans le code. Cette première application se veut être simple. Sur notre github vous pourrez trouver une version plus abouttie de cette application.
+
+Notre message callback apparait bien dans notre Console Constellation.
+
+![ConstellationConsole](https://github.com/nsobczak/e-Holographer/blob/master/Images/Ma%201%C3%A8re%20application%20pour%20e-Holographer.PNG)
+
+Ici nous rentrons directement le chemin de nos vidéos en dur dans le code. Cette première application se veut être simple. Sur notre github vous pourrez trouver une version plus aboutie de cette application.
 
 
 ### L'application de contrôle
