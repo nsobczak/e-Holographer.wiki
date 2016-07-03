@@ -11,6 +11,8 @@ Pour réaliser notre plateau d'échec holographique en 3D nous choisissons d'uti
 Il nous faut pouvoir afficher des images du plateau mis à jour selon 4 points de vue différents. Nous avons donc créé 2 caméras supplémentaires. Afin de pouvoir afficher toutes les configurations imaginables, nous prenons des rendus de chaque pièce, sur chaque case, avec chaque caméra. Nous utiliserons ensuite des scripts python pour reconstituer le plateau en cours de jeu à partir de ces images unitaires.
 Ce travail étant très fastidieux, vous pouvez retrouver toutes ces images sur notre github.
 
+![Image unitaire](https://github.com/nsobczak/e-Holographer/blob/master/Images/JeuDechec.jpg)
+
 #### Les scripts python
 
 A chaque instant, le e-Holographer projette l’état du plateau de jeu. Pour réaliser cela, notre package doit fusionner les images unitaires des différentes pièces. Il réalise cette action sous 4 angles différents (vues de face, de côtés et de dos). Il réunit ensuite ces 4 images sur une seule plus grande de façon à ce que l’écran puisse projeter les 4 angles de l’image. Nous créons donc un script python qui s'occupe de faire tout cela.
@@ -19,7 +21,7 @@ Nous créons également un script python permettant de lancer des vidéos avec l
 
 Ces scripts python sont également disponibles sur notre github.
 
-![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Images/JeuDechec.jpg)
+![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Images/PlateauInitialFront.png)
 
 #### Le package
 Nous avons réalisé notre package en python. Il contient plusieurs message callbacks qui utilisent nos scripts python. Nous pouvons également ajouter des state object à notre package.
