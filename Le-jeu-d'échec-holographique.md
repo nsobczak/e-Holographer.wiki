@@ -130,6 +130,10 @@ def FinDuJeu():
     Constellation.WriteWarn("Game Over")
 </pre>
 
+Nous choisissons d'écrire un warning car il ressort au milieu des infos classiques.
+
+![Console log game over](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/Console%20log%20-%20game%20over.PNG)
+
 Nos message callbacks apparaissent dans notre ConstellationConsole.
 
 ![MC](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/Capture_ConstellationConsole_MC.png)
