@@ -66,7 +66,7 @@ def MAJPlateau(caseDeDepart, caseDarrivee):
 
     global listeDesPieces 
     global cheminIdImage
-        global cheminScriptImage
+    global cheminScriptImage
 
     if ((caseDeDepart == 0) and (caseDarrivee == 0)):
         #Creation du plateau de départ quand on est en cours de jeu
@@ -95,6 +95,18 @@ def MAJPlateau(caseDeDepart, caseDarrivee):
         
         Constellation.WriteInfo("Maj plateau terminée")
 </pre>
+
+Il ne faut pas oublier d'initialiser les variables globales.
+
+<pre class="lang:python decode:true " >
+listeDesPieces = []	
+IdProcI = 0 
+cheminScriptVideo = "/home/pi/Desktop/scriptsRpi/bash/scriptVideo"
+cheminScriptImage = "/home/pi/Desktop/scriptsRpi/bash/scriptImage"
+cheminIdImage = "/home/pi/Desktop/scriptsRpi/bash/IdImage"
+cheminIdVideo = "/home/pi/Desktop/scriptsRpi/bash/IdVideo"
+</pre> 
+
 
 Par la suite nous souhaiterions déclencher des animations de combats lorsqu'un mouvement engendre la prise d’une pièce adverse. Cependant nous n'avons pas encore intégré cette fonctionnalité. Il s'agirait simplement d'un message callback qui lirait une vidéo.
 
