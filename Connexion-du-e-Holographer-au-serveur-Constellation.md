@@ -12,7 +12,7 @@ Dans les 2 cas, il suffit de brancher l'écran avec un câble VGA ou HDMI suivan
 ### Pour un [Raspberry pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
 
 Les étapes pour connecter un Rapsberry à Constellation :
-- Installation de raspbian
+- [Installation de Raspbian](http://raspbian-france.fr/creation-carte-sd-raspberry-raspbian-sous-gnulinux/)
 - Installation de mono 3.10 ou 3.12
 - Installation d'une sentinelle constellation sur le Raspberry
 - Connexion de la sentinelle au serveur de constellation
