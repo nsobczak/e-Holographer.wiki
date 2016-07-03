@@ -1,7 +1,7 @@
-#	Connecter le e-Holographer au serveur Constellation
+##	Connecter le e-Holographer au serveur Constellation
 
 
-## Le choix de l'ordinateur qui contrôle le e-Holographer
+### Le choix de l'ordinateur qui contrôle le e-Holographer
 
 Le e-Holographer peut-être contrôlé par un Raspberry ou par un plus gros pc tournant sous Windows.
 
@@ -9,7 +9,7 @@ Typiquement, pour afficher de simples images, un Raspberry suffit. Pour interagi
 
 Dans les 2 cas, il suffit de brancher l'écran avec un câble VGA ou HDMI suivant le moniteur choisi.
 
-### Pour un [Raspberry pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+#### Pour un [Raspberry pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
 
 Les étapes pour connecter un Rapsberry à Constellation :
 - [Installation de Raspbian](http://raspbian-france.fr/creation-carte-sd-raspberry-raspbian-sous-gnulinux/)
@@ -21,19 +21,19 @@ Pour créer un package sur notre Raspberry, il va falloir installer python 2.7.
 
 Pour retrouver le détail de l'installation d'une sentinelle et de python sous linux, rendez-vous sur le site https://developer.myconstellation.io/
 
-### Pour un ordinateur équipé de Windows
+#### Pour un ordinateur équipé de Windows
 
 Il suffit de lancer le _Web Platform Installer_ et d'installer la sentinelle. Pour créer un package en python il faut également installer python 2.7.
 
 Là encore, il est possible de retrouver le détail de l'installation d'une sentinelle et de pyhton sous windows sur le site https://developer.myconstellation.io/
 
-## Interagir avec le e-Holographer
+### Interagir avec le e-Holographer
 
 Pour contrôler un hologramme, il faut réaliser une application en 2 parties. Nous avons un package déployé sur la sentinelle e-Holographer et une application sur smartphone/tablette pour contrôler notre package. L'application est optionnelle mais elle permet à l'utilisateur d'avoir une interface de contrôle plus sympathique et modifiable à volonté.
 
 ![Interaction avec le e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Sch%C3%A9ma%20appli%2Cconstellation%2Cpackage.png)
 
-### Package e-Holographer
+#### Package e-Holographer
 
 Pour chaque application créée, il faut créer un package à déployer sur le e-Holographer.
 
@@ -41,7 +41,7 @@ Si l'on utilise un Rapsberry, il est nécessaire de créer le package en python.
 
 
 
-### Application de contrôle
+#### Application de contrôle
 
 Il est très facilement possible de réaliser des applications pour smartphone/tablette en utilisant Cordova. Cordova nous permet, en effet, de transformer une simple application web en application Androïd, IOS, Blackberry 10 OS, ...
 
