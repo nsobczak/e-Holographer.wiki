@@ -21,7 +21,7 @@ Un message callback prenant en paramètre un entier correspondant au numéro de 
 
 On va simplement choisir de lancer une vidéo ou une autre.
 
-Pour lire nos vidéos nous utilisons des commandes bat sous windows (commandes bash sous linux). Nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/) pour lire nos vidéos.
+Pour lire nos vidéos nous utilisons des commandes bat sous Windows (commandes bash sous Linux). Nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/) pour lire nos vidéos.
 
 
 ### L'application de contrôle
@@ -101,9 +101,10 @@ Nous obtenons alors le résultat suivant :
 
 Vous pouvez retrouvez notre application dans la partie "code" de notre github
 
+
 #### L'application pour Smartphone/Tablette
 
-Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir contrôler le lancement de nos hologrammes depuis un smatphone ou une tablette. Afin de convertir notre application, nous utilisons [Cordova](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry OS... Nous choisissons Androïd.
+Nous avons une application web qui fonctionne, mais nous souhaitons pouvoir contrôler le lancement de nos hologrammes depuis un smartphone ou une tablette. Afin de convertir notre application, nous utilisons [Cordova](https://cordova.apache.org/). Nous pouvons transformer notre application web en une application Androïd, IOS, Blackberry 10 OS... Nous choisissons Androïd.
 
 Nous devons inclure notre html dans celui généré par Cordova. Nous pouvons également remplacer le logo de l'application proposé par défaut par Cordova. Nous avons justement prévu un logo pour cette application :
 ![Logo application vidéo](https://github.com/nsobczak/e-Holographer/blob/master/Applications/Application%20de%20lancement%20d'un%20hologramme/e-Holographer%20-%20Video%20icon.png)
