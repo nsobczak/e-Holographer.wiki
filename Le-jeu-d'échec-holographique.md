@@ -51,6 +51,9 @@ def InfosConnection():
     Constellation.WriteInfo("Holographer connecté à Constellation")
 </pre>
 
+Nous voyons bien que notre message écrit dans notre console log.
+
+![Console log connexion](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/Console%20log%20-%20connexion.PNG)
 
 Le message callback principal est celui de la mise à jour du plateau. Lorsqu'un mouvement est exécuté dans l'application Androïd, le message est envoyé au e-Holographer qui met alors à jour son plateau holographique en 3D. Il prend en paramètres les numéros correspondant aux cases de départ et d'arrivée de la dernière pièce jouée (0 et 0 pour initialiser le plateau la 1ère fois). Par la suite, il suffira donc d'utiliser la fonction sendmessage() dans le fichier javascript de notre application 2D pour mettre à jour la position des pièces sur notre plateau holographique.
 
