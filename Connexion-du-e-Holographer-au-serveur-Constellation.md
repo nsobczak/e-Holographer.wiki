@@ -25,7 +25,7 @@ Pour retrouver le détail de l'installation d'une sentinelle et de python sous l
 
 Il suffit de lancer le _Web Platform Installer_ et d'installer la sentinelle. Pour créer un package en python il faut également installer python 2.7.
 
-Là encore, il est possible de retrouver le détail de l'installation d'une sentinelle et de pyhton sous windows sur le site https://developer.myconstellation.io/
+Là encore, il est possible de retrouver le détail de l'installation d'une sentinelle et de python sous windows sur le site https://developer.myconstellation.io/
 
 ### Interagir avec le e-Holographer
 
