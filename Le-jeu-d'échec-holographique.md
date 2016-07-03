@@ -11,7 +11,7 @@ Pour réaliser notre plateau d'échec holographique en 3D nous choisissons d'uti
 Il nous faut pouvoir afficher des images du plateau mis à jour selon 4 points de vue différents. Nous avons donc créé 2 caméras supplémentaires. Afin de pouvoir afficher toutes les configurations imaginables, nous prenons des rendus de chaque pièce, sur chaque case, avec chaque caméra. Nous utiliserons ensuite des scripts python pour reconstituer le plateau en cours de jeu à partir de ces images unitaires.
 Ce travail étant très fastidieux, vous pouvez retrouver toutes ces images sur notre github.
 
-![Image unitaire](https://github.com/nsobczak/e-Holographer/blob/master/Images/JeuDechec.jpg)
+![Image unitaire](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/JeuDechec.jpg)
 
 #### Les scripts python
 
@@ -21,7 +21,7 @@ Nous créons également un script python permettant de lancer des vidéos avec l
 
 Ces scripts python sont également disponibles sur notre github.
 
-![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Images/PlateauInitialFront.png)
+![Image représentant l'état du plateau en cours de jeu](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/PlateauInitialFront.png)
 
 #### Le package
 Nous avons réalisé notre package en python. Il contient plusieurs message callbacks qui utilisent nos scripts python. Nous pouvons également ajouter des state object à notre package.
@@ -120,7 +120,7 @@ def FinDuJeu():
 
 Nos message callbacks apparaissent dans notre ConstellationConsole.
 
-![MC](https://github.com/nsobczak/e-Holographer/blob/master/Images/Capture_ConstellationConsole_MC.png)
+![MC](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/Capture_ConstellationConsole_MC.png)
 
 
 
@@ -136,7 +136,7 @@ def OnStart():
 
 Notre state object apparait dans notre ConstellationConsole.
 
-![SO](https://github.com/nsobczak/e-Holographer/blob/master/Images/Capture_ConstellationConsole_SO.png)
+![SO](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/Capture_ConstellationConsole_SO.png)
 
 Nous aimerions créer des state object permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
 Idées d'informations à transmettre dans les state object :
@@ -220,6 +220,8 @@ function getInCheckPieces() {
 }
 </pre>
 
+Notre application web ressemble à ça :
+![Application Web](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/CaptureAppliWeb.PNG)
 
 #### L'application pour smartphone/tablette
 
