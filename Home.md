@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de e-Holographer !
+# Bienvenue sur le wiki du e-Holographer !
 
 ## Introduction
 
