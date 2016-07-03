@@ -246,4 +246,4 @@ Vous pouvez retrouvez notre application complète dans la partie "code" de notre
 
 Désormais, lorsque nous jouons aux echecs sur notre smartphone, le e-Holographer nous affiche le plateau en hologramme.
 
-![Logo de l'appli 2D](https://github.com/nsobczak/e-Holographer/blob/master/Images/D%C3%A9mo%20jeu%20d'%C3%A9chec%20holographique.PNG)
+![Résultat final](https://github.com/nsobczak/e-Holographer/blob/master/Images/ChessGame/D%C3%A9mo%20jeu%20d'%C3%A9chec%20holographique.PNG)
