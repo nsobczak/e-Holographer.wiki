@@ -19,7 +19,7 @@ Il est également possible de créer ses propres vidéos à partir de n'importe 
 
 On va simplement choisir de lancer une vidéo ou une autre.
 
-Pour lire nos vidéos nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/). Il est aussi possible d'utiliser Windows Média Player.
+Pour lire nos vidéos nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/). Il est aussi possible d'utiliser [Windows Média Player](https://support.microsoft.com/fr-fr/help/14209/get-windows-media-player).
 
 Pour lire une vidéo il suffit de créer un message callback prenant en paramètre le chemin d'accès de la vidéo. Vous pouvez retrouver ce package sur notre github.
 
