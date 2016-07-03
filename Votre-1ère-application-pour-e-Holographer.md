@@ -21,6 +21,14 @@ Notre package va simplement choisir de lancer une vidéo ou une autre.
 
 Pour lire nos vidéos nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/). Il est aussi possible d'utiliser [Windows Média Player](https://support.microsoft.com/fr-fr/help/14209/get-windows-media-player). 
 
+Nous définissons une 1ère fonction pour afficher 1 vidéo.
+<pre class="lang:python decode:true " >
+# Fonction permettant d'afficher une vidéo sous windows
+def callVideoWindows(instruction,  logiciel, chemin):
+
+    os.system('CALL '+logiciel+' '+chemin)
+</pre>
+
 Notre message callback prend un entier en paramètre correspondant au numéro que nous allons attribuer aux vidéos.
 
 <pre class="lang:python decode:true " >
@@ -34,7 +42,7 @@ def CallVideo(data):
         callVideo('CALL', '&lt;Chemin vers la 2eme video que l'on veut lancer&gt;)
 
         Constellation.WriteInfo(data)
-</pre> 
+</pre>
 Ici nous rentrons directement le chemin de nos vidéos en dur dans le code. Cette première application se veut être simple. Sur notre github vous pourrez trouver une version plus abouttie de cette application.
 
 
