@@ -130,11 +130,11 @@ def OnStart():
 
 Nous aimerions créer des _state object_ permettant d'obtenir des informations sur une partie. Il serait alors possible de dresser le profil d'un joueur et de suivre l'évolution de son niveau.
 
-Idées de _state object_ possibles :
+Idées d'informations à transmettre dans les state object :
 -	Nombre de pièces perdues pendant la partie
 -	Type des pièces perdues
--	Nombre de pièces abattues/tuées
--	Types des pièces abattues/tuées
+-	Nombre de pièces perdues/prises
+-	Types des pièces perdues/prises
 -	Durée moyenne pour réaliser un coup
 -	Pièce la plus souvent déplacée
 
