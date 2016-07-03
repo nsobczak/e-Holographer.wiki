@@ -99,7 +99,7 @@ Nous obtenons alors le résultat suivant :
 
 ![Ma 1ère application pour e-Holographer](https://github.com/nsobczak/e-Holographer/blob/master/Images/Ma%201%C3%A8re%20application%20pour%20e-Holographer.PNG)
 
-Vous pouvez retrouvez notre application dans la partie "code" de notre github
+Vous pouvez retrouver notre application dans la partie "code" de notre github.
 
 
 #### L'application pour Smartphone/Tablette
