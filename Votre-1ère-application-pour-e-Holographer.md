@@ -21,7 +21,7 @@ Notre package va simplement choisir de lancer une vidéo ou une autre.
 
 Pour lire nos vidéos nous utilisons le logiciel [vlc](http://www.videolan.org/vlc/). Il est aussi possible d'utiliser [Windows Média Player](https://support.microsoft.com/fr-fr/help/14209/get-windows-media-player). 
 
-Nous définissons une 1ère fonction pour afficher 1 vidéo.
+Nous définissons une 1ère fonction pour lancer une vidéo.
 <pre class="lang:python decode:true " >
 # Fonction permettant d'afficher une vidéo sous windows
 def callVideoWindows(instruction,  logiciel, chemin):
@@ -29,7 +29,7 @@ def callVideoWindows(instruction,  logiciel, chemin):
     os.system('CALL '+logiciel+' '+chemin)
 </pre>
 
-Notre message callback prend un entier en paramètre correspondant au numéro que nous allons attribuer aux vidéos.
+Notre message callback prend un entier en paramètre correspondant à un des numéros que nous allons attribuer aux vidéos.
 
 <pre class="lang:python decode:true " >
 @Constellation.MessageCallback()
